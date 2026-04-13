@@ -1,0 +1,857 @@
+{
+  "PvOnHeader" : {
+    "generated" : "2026-04-12T20:53:20+02:00",
+    "val_dat" : "2026-04-12T00:00:00+02:00",
+    "vl_id" : 467,
+    "nvv_id" : 542
+  },
+  "list" : [ {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "01",
+    "valp" : 13434,
+    "megj" : 10123,
+    "feldar" : 26.92,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "02",
+    "valp" : 31306,
+    "megj" : 23757,
+    "feldar" : 38.2,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "03",
+    "valp" : 28105,
+    "megj" : 23970,
+    "feldar" : 39.56,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "04",
+    "valp" : 10944,
+    "megj" : 9399,
+    "feldar" : 16.48,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "05",
+    "valp" : 28400,
+    "megj" : 22490,
+    "feldar" : 41.98,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "06",
+    "valp" : 26440,
+    "megj" : 21301,
+    "feldar" : 35.0,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "07",
+    "valp" : 22646,
+    "megj" : 17955,
+    "feldar" : 34.62,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "08",
+    "valp" : 38120,
+    "megj" : 31222,
+    "feldar" : 51.76,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "09",
+    "valp" : 52911,
+    "megj" : 42470,
+    "feldar" : 74.0,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "10",
+    "valp" : 25345,
+    "megj" : 21657,
+    "feldar" : 36.36,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "11",
+    "valp" : 3881,
+    "megj" : 2965,
+    "feldar" : 7.59,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "12",
+    "valp" : 32840,
+    "megj" : 27209,
+    "feldar" : 40.26,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "13",
+    "valp" : 23671,
+    "megj" : 19386,
+    "feldar" : 34.62,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "14",
+    "valp" : 37919,
+    "megj" : 32653,
+    "feldar" : 52.27,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "15",
+    "valp" : 48910,
+    "megj" : 41604,
+    "feldar" : 64.77,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "01",
+    "evk" : "16",
+    "valp" : 34612,
+    "megj" : 28061,
+    "feldar" : 47.42,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "02",
+    "evk" : "01",
+    "valp" : 39092,
+    "megj" : 30563,
+    "feldar" : 58.11,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "02",
+    "evk" : "02",
+    "valp" : 39301,
+    "megj" : 30750,
+    "feldar" : 58.43,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "02",
+    "evk" : "03",
+    "valp" : 28862,
+    "megj" : 22113,
+    "feldar" : 45.95,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "02",
+    "evk" : "04",
+    "valp" : 36879,
+    "megj" : 27539,
+    "feldar" : 54.55,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "03",
+    "evk" : "01",
+    "valp" : 39215,
+    "megj" : 30593,
+    "feldar" : 62.82,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "03",
+    "evk" : "02",
+    "valp" : 40398,
+    "megj" : 32104,
+    "feldar" : 61.9,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "03",
+    "evk" : "03",
+    "valp" : 26597,
+    "megj" : 20915,
+    "feldar" : 48.81,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "03",
+    "evk" : "04",
+    "valp" : 30762,
+    "megj" : 23615,
+    "feldar" : 48.89,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "03",
+    "evk" : "05",
+    "valp" : 31475,
+    "megj" : 22884,
+    "feldar" : 51.28,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "03",
+    "evk" : "06",
+    "valp" : 25047,
+    "megj" : 18961,
+    "feldar" : 42.86,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "04",
+    "evk" : "01",
+    "valp" : 43863,
+    "megj" : 35591,
+    "feldar" : 71.29,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "04",
+    "evk" : "02",
+    "valp" : 42166,
+    "megj" : 32066,
+    "feldar" : 70.33,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "04",
+    "evk" : "03",
+    "valp" : 44947,
+    "megj" : 34164,
+    "feldar" : 73.86,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "04",
+    "evk" : "04",
+    "valp" : 35541,
+    "megj" : 25831,
+    "feldar" : 56.0,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "01",
+    "valp" : 34334,
+    "megj" : 26499,
+    "feldar" : 52.63,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "02",
+    "valp" : 44382,
+    "megj" : 33395,
+    "feldar" : 69.62,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "03",
+    "valp" : 37036,
+    "megj" : 24635,
+    "feldar" : 61.83,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "04",
+    "valp" : 26978,
+    "megj" : 18823,
+    "feldar" : 48.06,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "05",
+    "valp" : 33523,
+    "megj" : 24001,
+    "feldar" : 61.07,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "06",
+    "valp" : 36978,
+    "megj" : 28285,
+    "feldar" : 56.6,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "05",
+    "evk" : "07",
+    "valp" : 37974,
+    "megj" : 29025,
+    "feldar" : 54.46,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "06",
+    "evk" : "01",
+    "valp" : 58608,
+    "megj" : 46636,
+    "feldar" : 74.29,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "06",
+    "evk" : "02",
+    "valp" : 52482,
+    "megj" : 41478,
+    "feldar" : 71.11,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "06",
+    "evk" : "03",
+    "valp" : 58856,
+    "megj" : 46370,
+    "feldar" : 80.0,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "06",
+    "evk" : "04",
+    "valp" : 54595,
+    "megj" : 43822,
+    "feldar" : 77.06,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "07",
+    "evk" : "01",
+    "valp" : 31053,
+    "megj" : 25709,
+    "feldar" : 50.0,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "07",
+    "evk" : "02",
+    "valp" : 21152,
+    "megj" : 17567,
+    "feldar" : 36.36,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "07",
+    "evk" : "03",
+    "valp" : 23097,
+    "megj" : 19296,
+    "feldar" : 37.18,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "07",
+    "evk" : "04",
+    "valp" : 26449,
+    "megj" : 20999,
+    "feldar" : 45.59,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "07",
+    "evk" : "05",
+    "valp" : 34999,
+    "megj" : 26624,
+    "feldar" : 63.64,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "08",
+    "evk" : "01",
+    "valp" : 14782,
+    "megj" : 11611,
+    "feldar" : 23.19,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "08",
+    "evk" : "02",
+    "valp" : 17738,
+    "megj" : 14647,
+    "feldar" : 25.88,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "08",
+    "evk" : "03",
+    "valp" : 17080,
+    "megj" : 14379,
+    "feldar" : 33.02,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "08",
+    "evk" : "04",
+    "valp" : 33166,
+    "megj" : 27912,
+    "feldar" : 50.0,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "08",
+    "evk" : "05",
+    "valp" : 38679,
+    "megj" : 31485,
+    "feldar" : 54.63,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "09",
+    "evk" : "01",
+    "valp" : 30211,
+    "megj" : 24792,
+    "feldar" : 51.67,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "09",
+    "evk" : "02",
+    "valp" : 39382,
+    "megj" : 32401,
+    "feldar" : 58.06,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "09",
+    "evk" : "03",
+    "valp" : 25370,
+    "megj" : 19114,
+    "feldar" : 37.35,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "09",
+    "evk" : "04",
+    "valp" : 29404,
+    "megj" : 21162,
+    "feldar" : 48.39,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "09",
+    "evk" : "05",
+    "valp" : 34572,
+    "megj" : 25898,
+    "feldar" : 58.54,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "09",
+    "evk" : "06",
+    "valp" : 22603,
+    "megj" : 16974,
+    "feldar" : 35.8,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "10",
+    "evk" : "01",
+    "valp" : 40208,
+    "megj" : 32540,
+    "feldar" : 50.55,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "10",
+    "evk" : "02",
+    "valp" : 38687,
+    "megj" : 30264,
+    "feldar" : 56.67,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "10",
+    "evk" : "03",
+    "valp" : 30899,
+    "megj" : 23822,
+    "feldar" : 41.24,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "11",
+    "evk" : "01",
+    "valp" : 27164,
+    "megj" : 21612,
+    "feldar" : 39.6,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "11",
+    "evk" : "02",
+    "valp" : 30702,
+    "megj" : 22842,
+    "feldar" : 46.91,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "11",
+    "evk" : "03",
+    "valp" : 31505,
+    "megj" : 22322,
+    "feldar" : 48.89,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "11",
+    "evk" : "04",
+    "valp" : 47921,
+    "megj" : 35680,
+    "feldar" : 72.16,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "12",
+    "evk" : "01",
+    "valp" : 44817,
+    "megj" : 36007,
+    "feldar" : 61.63,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "12",
+    "evk" : "02",
+    "valp" : 41497,
+    "megj" : 33016,
+    "feldar" : 56.57,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "12",
+    "evk" : "03",
+    "valp" : 43759,
+    "megj" : 34604,
+    "feldar" : 54.13,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "13",
+    "evk" : "01",
+    "valp" : 26629,
+    "megj" : 20238,
+    "feldar" : 48.21,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "13",
+    "evk" : "02",
+    "valp" : 37105,
+    "megj" : 29015,
+    "feldar" : 53.44,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "01",
+    "valp" : 29170,
+    "megj" : 24302,
+    "feldar" : 37.5,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "02",
+    "valp" : 37966,
+    "megj" : 32811,
+    "feldar" : 54.55,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "03",
+    "valp" : 11426,
+    "megj" : 9799,
+    "feldar" : 13.7,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "04",
+    "valp" : 34688,
+    "megj" : 29514,
+    "feldar" : 46.34,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "05",
+    "valp" : 29877,
+    "megj" : 25623,
+    "feldar" : 40.85,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "06",
+    "valp" : 15964,
+    "megj" : 13990,
+    "feldar" : 21.62,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "07",
+    "valp" : 27981,
+    "megj" : 22680,
+    "feldar" : 41.77,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "08",
+    "valp" : 37805,
+    "megj" : 31076,
+    "feldar" : 58.44,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "09",
+    "valp" : 31679,
+    "megj" : 25339,
+    "feldar" : 44.87,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "10",
+    "valp" : 28915,
+    "megj" : 23941,
+    "feldar" : 41.43,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "11",
+    "valp" : 28174,
+    "megj" : 23540,
+    "feldar" : 39.76,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "12",
+    "valp" : 41460,
+    "megj" : 31272,
+    "feldar" : 59.26,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "13",
+    "valp" : 32989,
+    "megj" : 25754,
+    "feldar" : 49.38,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "14",
+    "evk" : "14",
+    "valp" : 48548,
+    "megj" : 37165,
+    "feldar" : 69.32,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "15",
+    "evk" : "01",
+    "valp" : 40342,
+    "megj" : 32150,
+    "feldar" : 73.49,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "15",
+    "evk" : "02",
+    "valp" : 30580,
+    "megj" : 22106,
+    "feldar" : 61.4,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "15",
+    "evk" : "03",
+    "valp" : 34347,
+    "megj" : 26451,
+    "feldar" : 62.18,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "15",
+    "evk" : "04",
+    "valp" : 23069,
+    "megj" : 18153,
+    "feldar" : 51.33,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "16",
+    "evk" : "01",
+    "valp" : 45266,
+    "megj" : 36445,
+    "feldar" : 68.75,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "16",
+    "evk" : "02",
+    "valp" : 33453,
+    "megj" : 25095,
+    "feldar" : 46.67,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "16",
+    "evk" : "03",
+    "valp" : 20726,
+    "megj" : 15667,
+    "feldar" : 29.29,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "16",
+    "evk" : "04",
+    "valp" : 29694,
+    "megj" : 20868,
+    "feldar" : 47.46,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "16",
+    "evk" : "05",
+    "valp" : 33760,
+    "megj" : 24750,
+    "feldar" : 46.88,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "16",
+    "evk" : "06",
+    "valp" : 25616,
+    "megj" : 18907,
+    "feldar" : 42.05,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "17",
+    "evk" : "01",
+    "valp" : 34486,
+    "megj" : 26957,
+    "feldar" : 64.63,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "17",
+    "evk" : "02",
+    "valp" : 21110,
+    "megj" : 16253,
+    "feldar" : 42.86,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "17",
+    "evk" : "03",
+    "valp" : 36701,
+    "megj" : 28895,
+    "feldar" : 67.47,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "18",
+    "evk" : "01",
+    "valp" : 7810,
+    "megj" : 6342,
+    "feldar" : 13.95,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "18",
+    "evk" : "02",
+    "valp" : 44753,
+    "megj" : 37452,
+    "feldar" : 70.73,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "18",
+    "evk" : "03",
+    "valp" : 34491,
+    "megj" : 28360,
+    "feldar" : 57.14,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "19",
+    "evk" : "01",
+    "valp" : 44467,
+    "megj" : 37438,
+    "feldar" : 64.89,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "19",
+    "evk" : "02",
+    "valp" : 34271,
+    "megj" : 28088,
+    "feldar" : 54.08,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "19",
+    "evk" : "03",
+    "valp" : 28806,
+    "megj" : 22845,
+    "feldar" : 47.41,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "19",
+    "evk" : "04",
+    "valp" : 30454,
+    "megj" : 23764,
+    "feldar" : 50.78,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "20",
+    "evk" : "01",
+    "valp" : 40325,
+    "megj" : 33403,
+    "feldar" : 59.72,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "20",
+    "evk" : "02",
+    "valp" : 33189,
+    "megj" : 26814,
+    "feldar" : 48.97,
+    "szavazokorok" : [ ]
+  }, {
+    "jelido" : "8",
+    "maz" : "20",
+    "evk" : "03",
+    "valp" : 26457,
+    "megj" : 20679,
+    "feldar" : 42.75,
+    "szavazokorok" : [ ]
+  } ]
+}

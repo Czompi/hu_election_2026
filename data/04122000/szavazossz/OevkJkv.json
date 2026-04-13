@@ -1,0 +1,6143 @@
+{
+  "PvOnHeader" : {
+    "generated" : "2026-04-12T19:59:33+02:00",
+    "val_dat" : "2026-04-12T00:00:00+02:00",
+    "vl_id" : 467,
+    "nvv_id" : 542
+  },
+  "list" : [ {
+    "maz" : "01",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 2.63,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 75,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 398,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 398,
+      "szavkorben_megjelent" : 280,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 280,
+      "szavazott_osszesen_szaz" : 70.35,
+      "szl_urna_boritek" : 280,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 1.07,
+      "szl_ervenyes" : 277,
+      "szl_ervenyes_szaz" : 98.93,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140603,
+        "szavazat" : 172,
+        "szavazat_szaz" : 62.09,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140745,
+        "szavazat" : 81,
+        "szavazat_szaz" : 29.24
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140622,
+        "szavazat" : 11,
+        "szavazat_szaz" : 3.97
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140325,
+        "szavazat" : 7,
+        "szavazat_szaz" : 2.53
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140907,
+        "szavazat" : 6,
+        "szavazat_szaz" : 2.17
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140383,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 87,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140323,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140768,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140234,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140546,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140200,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140920,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140441,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 88,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140503,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140362,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140818,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140638,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140886,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140309,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 89,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140763,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140727,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140642,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140949,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140324,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140664,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 1.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 80,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 860,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 860,
+      "szavkorben_megjelent" : 715,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 715,
+      "szavazott_osszesen_szaz" : 83.14,
+      "szl_urna_boritek" : 714,
+      "szl_ervenytelen" : 6,
+      "szl_ervenytelen_szaz" : 0.84,
+      "szl_ervenyes" : 708,
+      "szl_ervenyes_szaz" : 99.16,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140623,
+        "szavazat" : 492,
+        "szavazat_szaz" : 69.49,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140811,
+        "szavazat" : 158,
+        "szavazat_szaz" : 22.32
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140487,
+        "szavazat" : 25,
+        "szavazat_szaz" : 3.53
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140283,
+        "szavazat" : 20,
+        "szavazat_szaz" : 2.82
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140961,
+        "szavazat" : 13,
+        "szavazat_szaz" : 1.84
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "06",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 78,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140874,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140389,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140644,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140606,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140455,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140784,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "07",
+    "egyeni_jkv" : {
+      "feldar" : 1.3,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 76,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 635,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 635,
+      "szavkorben_megjelent" : 476,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 476,
+      "szavazott_osszesen_szaz" : 74.96,
+      "szl_urna_boritek" : 476,
+      "szl_ervenytelen" : 2,
+      "szl_ervenytelen_szaz" : 0.42,
+      "szl_ervenyes" : 474,
+      "szl_ervenyes_szaz" : 99.58,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140659,
+        "szavazat" : 317,
+        "szavazat_szaz" : 66.88,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140846,
+        "szavazat" : 123,
+        "szavazat_szaz" : 25.95
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140341,
+        "szavazat" : 14,
+        "szavazat_szaz" : 2.95
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140277,
+        "szavazat" : 14,
+        "szavazat_szaz" : 2.95
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140945,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.84
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140193,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.42
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "08",
+    "egyeni_jkv" : {
+      "feldar" : 1.2,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 82,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 671,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 671,
+      "szavkorben_megjelent" : 556,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 556,
+      "szavazott_osszesen_szaz" : 82.86,
+      "szl_urna_boritek" : 556,
+      "szl_ervenytelen" : 1,
+      "szl_ervenytelen_szaz" : 0.18,
+      "szl_ervenyes" : 555,
+      "szl_ervenyes_szaz" : 99.82,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140654,
+        "szavazat" : 359,
+        "szavazat_szaz" : 64.68,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140800,
+        "szavazat" : 166,
+        "szavazat_szaz" : 29.91
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140497,
+        "szavazat" : 20,
+        "szavazat_szaz" : 3.6
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140880,
+        "szavazat" : 7,
+        "szavazat_szaz" : 1.26
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140431,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.54
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140695,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "09",
+    "egyeni_jkv" : {
+      "feldar" : 6.06,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 6,
+      "norm_szk_db" : 98,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4228,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4228,
+      "szavkorben_megjelent" : 3443,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3443,
+      "szavazott_osszesen_szaz" : 81.43,
+      "szl_urna_boritek" : 3442,
+      "szl_ervenytelen" : 17,
+      "szl_ervenytelen_szaz" : 0.49,
+      "szl_ervenyes" : 3425,
+      "szl_ervenyes_szaz" : 99.51,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140530,
+        "szavazat" : 2078,
+        "szavazat_szaz" : 60.67,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140731,
+        "szavazat" : 1039,
+        "szavazat_szaz" : 30.34
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140617,
+        "szavazat" : 199,
+        "szavazat_szaz" : 5.81
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140335,
+        "szavazat" : 57,
+        "szavazat_szaz" : 1.66
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140897,
+        "szavazat" : 42,
+        "szavazat_szaz" : 1.23
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140355,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.29
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "10",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 65,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140516,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140882,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140807,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140498,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140280,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "11",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 77,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140618,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140226,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140436,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140312,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140680,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140861,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140740,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "12",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 74,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140544,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140456,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140377,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140859,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140919,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "13",
+    "egyeni_jkv" : {
+      "feldar" : 1.28,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 77,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 61,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 61,
+      "szavkorben_megjelent" : 45,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 45,
+      "szavazott_osszesen_szaz" : 73.77,
+      "szl_urna_boritek" : 45,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 45,
+      "szl_ervenyes_szaz" : 100.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140805,
+        "szavazat" : 23,
+        "szavazat_szaz" : 51.11,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140520,
+        "szavazat" : 16,
+        "szavazat_szaz" : 35.56
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140705,
+        "szavazat" : 3,
+        "szavazat_szaz" : 6.67
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140306,
+        "szavazat" : 2,
+        "szavazat_szaz" : 4.44
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140978,
+        "szavazat" : 1,
+        "szavazat_szaz" : 2.22
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140476,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "14",
+    "egyeni_jkv" : {
+      "feldar" : 1.15,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 86,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 678,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 678,
+      "szavkorben_megjelent" : 557,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 557,
+      "szavazott_osszesen_szaz" : 82.15,
+      "szl_urna_boritek" : 557,
+      "szl_ervenytelen" : 1,
+      "szl_ervenytelen_szaz" : 0.18,
+      "szl_ervenyes" : 556,
+      "szl_ervenyes_szaz" : 99.82,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140598,
+        "szavazat" : 305,
+        "szavazat_szaz" : 54.86,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140766,
+        "szavazat" : 204,
+        "szavazat_szaz" : 36.69
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140589,
+        "szavazat" : 31,
+        "szavazat_szaz" : 5.58
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140870,
+        "szavazat" : 8,
+        "szavazat_szaz" : 1.44
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140289,
+        "szavazat" : 6,
+        "szavazat_szaz" : 1.08
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140793,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.18
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140201,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.18
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "15",
+    "egyeni_jkv" : {
+      "feldar" : 4.55,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 87,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2369,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2369,
+      "szavkorben_megjelent" : 1978,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1978,
+      "szavazott_osszesen_szaz" : 83.5,
+      "szl_urna_boritek" : 1976,
+      "szl_ervenytelen" : 9,
+      "szl_ervenytelen_szaz" : 0.46,
+      "szl_ervenyes" : 1967,
+      "szl_ervenyes_szaz" : 99.54,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140667,
+        "szavazat" : 1163,
+        "szavazat_szaz" : 59.13,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140741,
+        "szavazat" : 650,
+        "szavazat_szaz" : 33.05
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140491,
+        "szavazat" : 109,
+        "szavazat_szaz" : 5.54
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140336,
+        "szavazat" : 32,
+        "szavazat_szaz" : 1.63
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140927,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.51
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 141054,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.1
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140232,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.05
+      } ]
+    }
+  }, {
+    "maz" : "01",
+    "evk" : "16",
+    "egyeni_jkv" : {
+      "feldar" : 3.09,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 96,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 835,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 835,
+      "szavkorben_megjelent" : 532,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 532,
+      "szavazott_osszesen_szaz" : 63.71,
+      "szl_urna_boritek" : 532,
+      "szl_ervenytelen" : 2,
+      "szl_ervenytelen_szaz" : 0.38,
+      "szl_ervenyes" : 530,
+      "szl_ervenyes_szaz" : 99.62,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140751,
+        "szavazat" : 265,
+        "szavazat_szaz" : 50.0,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140732,
+        "szavazat" : 196,
+        "szavazat_szaz" : 36.98
+      }, {
+        "szavlap_sorsz" : 9,
+        "ej_id" : 140486,
+        "szavazat" : 30,
+        "szavazat_szaz" : 5.66
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140195,
+        "szavazat" : 21,
+        "szavazat_szaz" : 3.96
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140532,
+        "szavazat" : 13,
+        "szavazat_szaz" : 2.45
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140867,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.94
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140706,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140965,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140898,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "02",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 2.7,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 73,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1659,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1659,
+      "szavkorben_megjelent" : 1350,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1350,
+      "szavazott_osszesen_szaz" : 81.37,
+      "szl_urna_boritek" : 1347,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 0.52,
+      "szl_ervenyes" : 1340,
+      "szl_ervenyes_szaz" : 99.48,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140515,
+        "szavazat" : 793,
+        "szavazat_szaz" : 59.18,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140769,
+        "szavazat" : 462,
+        "szavazat_szaz" : 34.48
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140573,
+        "szavazat" : 54,
+        "szavazat_szaz" : 4.03
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140293,
+        "szavazat" : 18,
+        "szavazat_szaz" : 1.34
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140947,
+        "szavazat" : 13,
+        "szavazat_szaz" : 0.97
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140313,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 141160,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "02",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 3.37,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 88,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 659,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 659,
+      "szavkorben_megjelent" : 536,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 536,
+      "szavazott_osszesen_szaz" : 81.34,
+      "szl_urna_boritek" : 536,
+      "szl_ervenytelen" : 4,
+      "szl_ervenytelen_szaz" : 0.75,
+      "szl_ervenyes" : 532,
+      "szl_ervenyes_szaz" : 99.25,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140517,
+        "szavazat" : 307,
+        "szavazat_szaz" : 57.71,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140806,
+        "szavazat" : 192,
+        "szavazat_szaz" : 36.09
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140572,
+        "szavazat" : 26,
+        "szavazat_szaz" : 4.89
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140402,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.94
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140948,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.38
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140976,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "02",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 11.49,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 17,
+      "norm_szk_db" : 147,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4748,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4748,
+      "szavkorben_megjelent" : 3580,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3580,
+      "szavazott_osszesen_szaz" : 75.4,
+      "szl_urna_boritek" : 3579,
+      "szl_ervenytelen" : 29,
+      "szl_ervenytelen_szaz" : 0.81,
+      "szl_ervenyes" : 3550,
+      "szl_ervenyes_szaz" : 99.19,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140666,
+        "szavazat" : 1665,
+        "szavazat_szaz" : 46.9,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140726,
+        "szavazat" : 1638,
+        "szavazat_szaz" : 46.14
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140443,
+        "szavazat" : 213,
+        "szavazat_szaz" : 6.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140332,
+        "szavazat" : 19,
+        "szavazat_szaz" : 0.54
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140970,
+        "szavazat" : 15,
+        "szavazat_szaz" : 0.42
+      } ]
+    }
+  }, {
+    "maz" : "02",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 14.55,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 32,
+      "norm_szk_db" : 219,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4975,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4975,
+      "szavkorben_megjelent" : 3229,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3229,
+      "szavazott_osszesen_szaz" : 64.9,
+      "szl_urna_boritek" : 3222,
+      "szl_ervenytelen" : 25,
+      "szl_ervenytelen_szaz" : 0.78,
+      "szl_ervenyes" : 3197,
+      "szl_ervenyes_szaz" : 99.22,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140830,
+        "szavazat" : 1608,
+        "szavazat_szaz" : 50.3,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140576,
+        "szavazat" : 1381,
+        "szavazat_szaz" : 43.2
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140467,
+        "szavazat" : 145,
+        "szavazat_szaz" : 4.54
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140511,
+        "szavazat" : 24,
+        "szavazat_szaz" : 0.75
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140962,
+        "szavazat" : 21,
+        "szavazat_szaz" : 0.66
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140302,
+        "szavazat" : 16,
+        "szavazat_szaz" : 0.5
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140789,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.06
+      } ]
+    }
+  }, {
+    "maz" : "03",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 8.97,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 7,
+      "norm_szk_db" : 77,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 5040,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 5040,
+      "szavkorben_megjelent" : 3344,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3344,
+      "szavazott_osszesen_szaz" : 66.35,
+      "szl_urna_boritek" : 3342,
+      "szl_ervenytelen" : 17,
+      "szl_ervenytelen_szaz" : 0.51,
+      "szl_ervenyes" : 3325,
+      "szl_ervenyes_szaz" : 99.49,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140559,
+        "szavazat" : 1641,
+        "szavazat_szaz" : 49.35,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140835,
+        "szavazat" : 1446,
+        "szavazat_szaz" : 43.49
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140602,
+        "szavazat" : 214,
+        "szavazat_szaz" : 6.44
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140863,
+        "szavazat" : 24,
+        "szavazat_szaz" : 0.72
+      } ]
+    }
+  }, {
+    "maz" : "03",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 7.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 6,
+      "norm_szk_db" : 82,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4465,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4465,
+      "szavkorben_megjelent" : 3544,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3544,
+      "szavazott_osszesen_szaz" : 79.37,
+      "szl_urna_boritek" : 3544,
+      "szl_ervenytelen" : 14,
+      "szl_ervenytelen_szaz" : 0.4,
+      "szl_ervenyes" : 3530,
+      "szl_ervenyes_szaz" : 99.6,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140562,
+        "szavazat" : 2015,
+        "szavazat_szaz" : 57.08,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140798,
+        "szavazat" : 1227,
+        "szavazat_szaz" : 34.76
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140683,
+        "szavazat" : 218,
+        "szavazat_szaz" : 6.18
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140296,
+        "szavazat" : 35,
+        "szavazat_szaz" : 0.99
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140862,
+        "szavazat" : 34,
+        "szavazat_szaz" : 0.96
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140437,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.03
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140781,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "03",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 4.76,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 83,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 918,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 918,
+      "szavkorben_megjelent" : 689,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 689,
+      "szavazott_osszesen_szaz" : 75.05,
+      "szl_urna_boritek" : 689,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.44,
+      "szl_ervenyes" : 686,
+      "szl_ervenyes_szaz" : 99.56,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140552,
+        "szavazat" : 366,
+        "szavazat_szaz" : 53.35,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140794,
+        "szavazat" : 259,
+        "szavazat_szaz" : 37.76
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140613,
+        "szavazat" : 44,
+        "szavazat_szaz" : 6.41
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140217,
+        "szavazat" : 16,
+        "szavazat_szaz" : 2.33
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140203,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.15
+      } ]
+    }
+  }, {
+    "maz" : "03",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 3.33,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 89,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1226,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1226,
+      "szavkorben_megjelent" : 902,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 902,
+      "szavazott_osszesen_szaz" : 73.57,
+      "szl_urna_boritek" : 902,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 0.78,
+      "szl_ervenyes" : 895,
+      "szl_ervenyes_szaz" : 99.22,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140670,
+        "szavazat" : 427,
+        "szavazat_szaz" : 47.71,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140852,
+        "szavazat" : 379,
+        "szavazat_szaz" : 42.35
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140563,
+        "szavazat" : 72,
+        "szavazat_szaz" : 8.04
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140294,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.89
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 141314,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.89
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140290,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.11
+      } ]
+    }
+  }, {
+    "maz" : "03",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 3.85,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 77,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1207,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1207,
+      "szavkorben_megjelent" : 775,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 775,
+      "szavazott_osszesen_szaz" : 64.21,
+      "szl_urna_boritek" : 774,
+      "szl_ervenytelen" : 6,
+      "szl_ervenytelen_szaz" : 0.78,
+      "szl_ervenyes" : 768,
+      "szl_ervenyes_szaz" : 99.22,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140841,
+        "szavazat" : 342,
+        "szavazat_szaz" : 44.53,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140688,
+        "szavazat" : 340,
+        "szavazat_szaz" : 44.27
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140494,
+        "szavazat" : 75,
+        "szavazat_szaz" : 9.77
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140571,
+        "szavazat" : 8,
+        "szavazat_szaz" : 1.04
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140832,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.39
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140310,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "03",
+    "evk" : "06",
+    "egyeni_jkv" : {
+      "feldar" : 1.3,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 76,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 365,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 365,
+      "szavkorben_megjelent" : 254,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 254,
+      "szavazott_osszesen_szaz" : 69.59,
+      "szl_urna_boritek" : 254,
+      "szl_ervenytelen" : 1,
+      "szl_ervenytelen_szaz" : 0.39,
+      "szl_ervenyes" : 253,
+      "szl_ervenyes_szaz" : 99.61,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140636,
+        "szavazat" : 113,
+        "szavazat_szaz" : 44.66,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140844,
+        "szavazat" : 106,
+        "szavazat_szaz" : 41.9
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140709,
+        "szavazat" : 33,
+        "szavazat_szaz" : 13.04
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140314,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.4
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140330,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "04",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 7.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 7,
+      "norm_szk_db" : 99,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 3567,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 3567,
+      "szavkorben_megjelent" : 3025,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3025,
+      "szavazott_osszesen_szaz" : 84.81,
+      "szl_urna_boritek" : 3024,
+      "szl_ervenytelen" : 12,
+      "szl_ervenytelen_szaz" : 0.4,
+      "szl_ervenyes" : 3012,
+      "szl_ervenyes_szaz" : 99.6,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140607,
+        "szavazat" : 1661,
+        "szavazat_szaz" : 55.15,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140776,
+        "szavazat" : 1063,
+        "szavazat_szaz" : 35.29
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140507,
+        "szavazat" : 228,
+        "szavazat_szaz" : 7.57
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140334,
+        "szavazat" : 41,
+        "szavazat_szaz" : 1.36
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140912,
+        "szavazat" : 19,
+        "szavazat_szaz" : 0.63
+      } ]
+    }
+  }, {
+    "maz" : "04",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 5.49,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 5,
+      "norm_szk_db" : 90,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1524,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1524,
+      "szavkorben_megjelent" : 1123,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1123,
+      "szavazott_osszesen_szaz" : 73.69,
+      "szl_urna_boritek" : 1121,
+      "szl_ervenytelen" : 6,
+      "szl_ervenytelen_szaz" : 0.54,
+      "szl_ervenyes" : 1115,
+      "szl_ervenyes_szaz" : 99.46,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140548,
+        "szavazat" : 538,
+        "szavazat_szaz" : 48.25,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140827,
+        "szavazat" : 507,
+        "szavazat_szaz" : 45.47
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140582,
+        "szavazat" : 55,
+        "szavazat_szaz" : 4.93
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140426,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.45
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141219,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.36
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140216,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.36
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140416,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.18
+      } ]
+    }
+  }, {
+    "maz" : "04",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 5.68,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 5,
+      "norm_szk_db" : 87,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2227,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2227,
+      "szavkorben_megjelent" : 1384,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1384,
+      "szavazott_osszesen_szaz" : 62.15,
+      "szl_urna_boritek" : 1382,
+      "szl_ervenytelen" : 13,
+      "szl_ervenytelen_szaz" : 0.94,
+      "szl_ervenyes" : 1369,
+      "szl_ervenyes_szaz" : 99.06,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140716,
+        "szavazat" : 873,
+        "szavazat_szaz" : 63.77,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140580,
+        "szavazat" : 430,
+        "szavazat_szaz" : 31.41
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140496,
+        "szavazat" : 54,
+        "szavazat_szaz" : 3.94
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140257,
+        "szavazat" : 6,
+        "szavazat_szaz" : 0.44
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 141208,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.22
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140398,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.22
+      } ]
+    }
+  }, {
+    "maz" : "04",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 4.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 99,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1787,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1787,
+      "szavkorben_megjelent" : 1193,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1193,
+      "szavazott_osszesen_szaz" : 66.76,
+      "szl_urna_boritek" : 1193,
+      "szl_ervenytelen" : 11,
+      "szl_ervenytelen_szaz" : 0.92,
+      "szl_ervenyes" : 1182,
+      "szl_ervenyes_szaz" : 99.08,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140674,
+        "szavazat" : 542,
+        "szavazat_szaz" : 45.85,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140746,
+        "szavazat" : 504,
+        "szavazat_szaz" : 42.64
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140481,
+        "szavazat" : 68,
+        "szavazat_szaz" : 5.75
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141225,
+        "szavazat" : 48,
+        "szavazat_szaz" : 4.06
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140677,
+        "szavazat" : 18,
+        "szavazat_szaz" : 1.52
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140682,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.17
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140394,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 75,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140783,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140936,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140565,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140276,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140556,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140260,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140900,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140421,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 1.27,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 78,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 727,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 727,
+      "szavkorben_megjelent" : 212,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 212,
+      "szavazott_osszesen_szaz" : 29.16,
+      "szl_urna_boritek" : 212,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 3.3,
+      "szl_ervenyes" : 205,
+      "szl_ervenyes_szaz" : 96.7,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140725,
+        "szavazat" : 140,
+        "szavazat_szaz" : 68.29,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140707,
+        "szavazat" : 60,
+        "szavazat_szaz" : 29.27
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140614,
+        "szavazat" : 3,
+        "szavazat_szaz" : 1.46
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140529,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.49
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140354,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.49
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140923,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140937,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140442,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 9.16,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 12,
+      "norm_szk_db" : 130,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2539,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2539,
+      "szavkorben_megjelent" : 1698,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1698,
+      "szavazott_osszesen_szaz" : 66.88,
+      "szl_urna_boritek" : 1698,
+      "szl_ervenytelen" : 17,
+      "szl_ervenytelen_szaz" : 1.0,
+      "szl_ervenyes" : 1681,
+      "szl_ervenyes_szaz" : 99.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140771,
+        "szavazat" : 879,
+        "szavazat_szaz" : 52.29,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 9,
+        "ej_id" : 140542,
+        "szavazat" : 686,
+        "szavazat_szaz" : 40.81
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140657,
+        "szavazat" : 81,
+        "szavazat_szaz" : 4.82
+      }, {
+        "szavlap_sorsz" : 10,
+        "ej_id" : 140268,
+        "szavazat" : 14,
+        "szavazat_szaz" : 0.83
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140567,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.59
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140975,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.42
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 141061,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.18
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 141045,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.06
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141132,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140440,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 6.98,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 9,
+      "norm_szk_db" : 128,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 524,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 524,
+      "szavkorben_megjelent" : 366,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 366,
+      "szavazott_osszesen_szaz" : 69.85,
+      "szl_urna_boritek" : 366,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.82,
+      "szl_ervenyes" : 363,
+      "szl_ervenyes_szaz" : 99.18,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140780,
+        "szavazat" : 184,
+        "szavazat_szaz" : 50.69,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140600,
+        "szavazat" : 166,
+        "szavazat_szaz" : 45.73
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140764,
+        "szavazat" : 12,
+        "szavazat_szaz" : 3.31
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140353,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.28
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140708,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 16.78,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 25,
+      "norm_szk_db" : 148,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4018,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4018,
+      "szavkorben_megjelent" : 2995,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2995,
+      "szavazott_osszesen_szaz" : 74.54,
+      "szl_urna_boritek" : 2995,
+      "szl_ervenytelen" : 31,
+      "szl_ervenytelen_szaz" : 1.04,
+      "szl_ervenyes" : 2964,
+      "szl_ervenyes_szaz" : 98.96,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140795,
+        "szavazat" : 1581,
+        "szavazat_szaz" : 53.34,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140514,
+        "szavazat" : 1193,
+        "szavazat_szaz" : 40.25
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140541,
+        "szavazat" : 152,
+        "szavazat_szaz" : 5.13
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140337,
+        "szavazat" : 13,
+        "szavazat_szaz" : 0.44
+      }, {
+        "szavlap_sorsz" : 9,
+        "ej_id" : 140941,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.27
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 141068,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.13
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140227,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.13
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 141007,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.13
+      }, {
+        "szavlap_sorsz" : 10,
+        "ej_id" : 141014,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140385,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.07
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "06",
+    "egyeni_jkv" : {
+      "feldar" : 11.32,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 12,
+      "norm_szk_db" : 105,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 6013,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 6013,
+      "szavkorben_megjelent" : 4856,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 4856,
+      "szavazott_osszesen_szaz" : 80.76,
+      "szl_urna_boritek" : 4856,
+      "szl_ervenytelen" : 22,
+      "szl_ervenytelen_szaz" : 0.45,
+      "szl_ervenyes" : 4834,
+      "szl_ervenyes_szaz" : 99.55,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140588,
+        "szavazat" : 2923,
+        "szavazat_szaz" : 60.47,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140813,
+        "szavazat" : 1632,
+        "szavazat_szaz" : 33.76
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140605,
+        "szavazat" : 221,
+        "szavazat_szaz" : 4.57
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140450,
+        "szavazat" : 47,
+        "szavazat_szaz" : 0.97
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140240,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.14
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140388,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.08
+      } ]
+    }
+  }, {
+    "maz" : "05",
+    "evk" : "07",
+    "egyeni_jkv" : {
+      "feldar" : 2.97,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 100,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2166,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2166,
+      "szavkorben_megjelent" : 1781,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1781,
+      "szavazott_osszesen_szaz" : 82.23,
+      "szl_urna_boritek" : 1780,
+      "szl_ervenytelen" : 9,
+      "szl_ervenytelen_szaz" : 0.51,
+      "szl_ervenyes" : 1771,
+      "szl_ervenyes_szaz" : 99.49,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140574,
+        "szavazat" : 1035,
+        "szavazat_szaz" : 58.44,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140778,
+        "szavazat" : 597,
+        "szavazat_szaz" : 33.71
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140527,
+        "szavazat" : 95,
+        "szavazat_szaz" : 5.36
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140430,
+        "szavazat" : 19,
+        "szavazat_szaz" : 1.07
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140906,
+        "szavazat" : 16,
+        "szavazat_szaz" : 0.9
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140501,
+        "szavazat" : 9,
+        "szavazat_szaz" : 0.51
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140401,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "06",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 2.86,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 69,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1633,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1633,
+      "szavkorben_megjelent" : 1302,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1302,
+      "szavazott_osszesen_szaz" : 79.73,
+      "szl_urna_boritek" : 1302,
+      "szl_ervenytelen" : 5,
+      "szl_ervenytelen_szaz" : 0.38,
+      "szl_ervenyes" : 1297,
+      "szl_ervenyes_szaz" : 99.62,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140533,
+        "szavazat" : 906,
+        "szavazat_szaz" : 69.85,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140856,
+        "szavazat" : 311,
+        "szavazat_szaz" : 23.98
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140592,
+        "szavazat" : 56,
+        "szavazat_szaz" : 4.32
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140287,
+        "szavazat" : 16,
+        "szavazat_szaz" : 1.23
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140917,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.62
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140271,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "06",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 4.49,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 88,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1507,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1507,
+      "szavkorben_megjelent" : 1054,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1054,
+      "szavazott_osszesen_szaz" : 69.94,
+      "szl_urna_boritek" : 1052,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 0.67,
+      "szl_ervenyes" : 1045,
+      "szl_ervenyes_szaz" : 99.33,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140643,
+        "szavazat" : 504,
+        "szavazat_szaz" : 48.23,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140854,
+        "szavazat" : 350,
+        "szavazat_szaz" : 33.49
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140599,
+        "szavazat" : 172,
+        "szavazat_szaz" : 16.46
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140303,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.96
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140980,
+        "szavazat" : 9,
+        "szavazat_szaz" : 0.86
+      } ]
+    }
+  }, {
+    "maz" : "06",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 6.09,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 7,
+      "norm_szk_db" : 114,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2648,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2648,
+      "szavkorben_megjelent" : 2157,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2157,
+      "szavazott_osszesen_szaz" : 81.46,
+      "szl_urna_boritek" : 2157,
+      "szl_ervenytelen" : 8,
+      "szl_ervenytelen_szaz" : 0.37,
+      "szl_ervenyes" : 2149,
+      "szl_ervenyes_szaz" : 99.63,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140645,
+        "szavazat" : 1070,
+        "szavazat_szaz" : 49.79,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140719,
+        "szavazat" : 716,
+        "szavazat_szaz" : 33.32
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140449,
+        "szavazat" : 220,
+        "szavazat_szaz" : 10.24
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140282,
+        "szavazat" : 127,
+        "szavazat_szaz" : 5.91
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140960,
+        "szavazat" : 15,
+        "szavazat_szaz" : 0.7
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140791,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.05
+      } ]
+    }
+  }, {
+    "maz" : "06",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 15.6,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 17,
+      "norm_szk_db" : 108,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 8749,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 8749,
+      "szavkorben_megjelent" : 6958,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 6958,
+      "szavazott_osszesen_szaz" : 79.53,
+      "szl_urna_boritek" : 6957,
+      "szl_ervenytelen" : 36,
+      "szl_ervenytelen_szaz" : 0.52,
+      "szl_ervenyes" : 6921,
+      "szl_ervenyes_szaz" : 99.48,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140595,
+        "szavazat" : 4163,
+        "szavazat_szaz" : 60.15,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140790,
+        "szavazat" : 2236,
+        "szavazat_szaz" : 32.31
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140681,
+        "szavazat" : 423,
+        "szavazat_szaz" : 6.11
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140891,
+        "szavazat" : 45,
+        "szavazat_szaz" : 0.65
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140343,
+        "szavazat" : 34,
+        "szavazat_szaz" : 0.49
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140198,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.12
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140615,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.12
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140252,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.06
+      } ]
+    }
+  }, {
+    "maz" : "07",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 3.9,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 76,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1416,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1416,
+      "szavkorben_megjelent" : 1203,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1203,
+      "szavazott_osszesen_szaz" : 84.96,
+      "szl_urna_boritek" : 1203,
+      "szl_ervenytelen" : 2,
+      "szl_ervenytelen_szaz" : 0.17,
+      "szl_ervenyes" : 1201,
+      "szl_ervenyes_szaz" : 99.83,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140765,
+        "szavazat" : 667,
+        "szavazat_szaz" : 55.54,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140777,
+        "szavazat" : 422,
+        "szavazat_szaz" : 35.14
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140518,
+        "szavazat" : 76,
+        "szavazat_szaz" : 6.33
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140331,
+        "szavazat" : 18,
+        "szavazat_szaz" : 1.5
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140877,
+        "szavazat" : 15,
+        "szavazat_szaz" : 1.25
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140241,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.17
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140414,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.08
+      } ]
+    }
+  }, {
+    "maz" : "07",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 76,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140831,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141131,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140973,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140413,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140251,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140655,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140658,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140338,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "07",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 1.28,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 77,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 284,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 284,
+      "szavkorben_megjelent" : 215,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 215,
+      "szavazott_osszesen_szaz" : 75.7,
+      "szl_urna_boritek" : 215,
+      "szl_ervenytelen" : 1,
+      "szl_ervenytelen_szaz" : 0.47,
+      "szl_ervenyes" : 214,
+      "szl_ervenyes_szaz" : 99.53,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140579,
+        "szavazat" : 109,
+        "szavazat_szaz" : 50.93,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140797,
+        "szavazat" : 78,
+        "szavazat_szaz" : 36.45
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140853,
+        "szavazat" : 24,
+        "szavazat_szaz" : 11.21
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140291,
+        "szavazat" : 3,
+        "szavazat_szaz" : 1.4
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140259,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140873,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "07",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 1.47,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 67,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 325,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 325,
+      "szavkorben_megjelent" : 243,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 243,
+      "szavazott_osszesen_szaz" : 74.77,
+      "szl_urna_boritek" : 243,
+      "szl_ervenytelen" : 1,
+      "szl_ervenytelen_szaz" : 0.41,
+      "szl_ervenyes" : 242,
+      "szl_ervenyes_szaz" : 99.59,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140762,
+        "szavazat" : 159,
+        "szavazat_szaz" : 65.7,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140772,
+        "szavazat" : 66,
+        "szavazat_szaz" : 27.27
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140483,
+        "szavazat" : 12,
+        "szavazat_szaz" : 4.96
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140896,
+        "szavazat" : 5,
+        "szavazat_szaz" : 2.07
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140262,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 141155,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140208,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140463,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "07",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 14.14,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 14,
+      "norm_szk_db" : 98,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 5060,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 5060,
+      "szavkorben_megjelent" : 3925,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3925,
+      "szavazott_osszesen_szaz" : 77.57,
+      "szl_urna_boritek" : 3924,
+      "szl_ervenytelen" : 13,
+      "szl_ervenytelen_szaz" : 0.33,
+      "szl_ervenyes" : 3911,
+      "szl_ervenyes_szaz" : 99.67,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140686,
+        "szavazat" : 2023,
+        "szavazat_szaz" : 51.73,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140675,
+        "szavazat" : 1577,
+        "szavazat_szaz" : 40.32
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140647,
+        "szavazat" : 246,
+        "szavazat_szaz" : 6.29
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140451,
+        "szavazat" : 35,
+        "szavazat_szaz" : 0.89
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140909,
+        "szavazat" : 30,
+        "szavazat_szaz" : 0.77
+      } ]
+    }
+  }, {
+    "maz" : "08",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 67,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140884,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140360,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140387,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140620,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140748,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140639,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "08",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 2.35,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 84,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "2",
+      "vp_belf_njben" : 199,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 199,
+      "szavkorben_megjelent" : 166,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 166,
+      "szavazott_osszesen_szaz" : 83.42,
+      "szl_urna_boritek" : 166,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 166,
+      "szl_ervenyes_szaz" : 100.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140633,
+        "szavazat" : 77,
+        "szavazat_szaz" : 46.39
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140754,
+        "szavazat" : 77,
+        "szavazat_szaz" : 46.39
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140624,
+        "szavazat" : 10,
+        "szavazat_szaz" : 6.02
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140957,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.6
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140390,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.6
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140758,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "08",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 4.72,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 5,
+      "norm_szk_db" : 105,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1008,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1008,
+      "szavkorben_megjelent" : 859,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 859,
+      "szavazott_osszesen_szaz" : 85.22,
+      "szl_urna_boritek" : 858,
+      "szl_ervenytelen" : 4,
+      "szl_ervenytelen_szaz" : 0.47,
+      "szl_ervenyes" : 854,
+      "szl_ervenyes_szaz" : 99.53,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140839,
+        "szavazat" : 446,
+        "szavazat_szaz" : 52.22,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140547,
+        "szavazat" : 339,
+        "szavazat_szaz" : 39.7
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140581,
+        "szavazat" : 61,
+        "szavazat_szaz" : 7.14
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141199,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.35
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140366,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.35
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140676,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.23
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140327,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "08",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 8.51,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 93,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1907,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1907,
+      "szavkorben_megjelent" : 1647,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1647,
+      "szavazott_osszesen_szaz" : 86.37,
+      "szl_urna_boritek" : 1647,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 0.43,
+      "szl_ervenyes" : 1640,
+      "szl_ervenyes_szaz" : 99.57,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140749,
+        "szavazat" : 774,
+        "szavazat_szaz" : 47.2,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140553,
+        "szavazat" : 713,
+        "szavazat_szaz" : 43.48
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140522,
+        "szavazat" : 120,
+        "szavazat_szaz" : 7.32
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140995,
+        "szavazat" : 13,
+        "szavazat_szaz" : 0.79
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140253,
+        "szavazat" : 11,
+        "szavazat_szaz" : 0.67
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140218,
+        "szavazat" : 6,
+        "szavazat_szaz" : 0.37
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140304,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.18
+      } ]
+    }
+  }, {
+    "maz" : "08",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 7.41,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 107,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1979,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1979,
+      "szavkorben_megjelent" : 1511,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1511,
+      "szavazott_osszesen_szaz" : 76.35,
+      "szl_urna_boritek" : 1510,
+      "szl_ervenytelen" : 8,
+      "szl_ervenytelen_szaz" : 0.53,
+      "szl_ervenyes" : 1502,
+      "szl_ervenyes_szaz" : 99.47,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140816,
+        "szavazat" : 784,
+        "szavazat_szaz" : 52.2,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140611,
+        "szavazat" : 605,
+        "szavazat_szaz" : 40.28
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140560,
+        "szavazat" : 87,
+        "szavazat_szaz" : 5.79
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140963,
+        "szavazat" : 17,
+        "szavazat_szaz" : 1.13
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140272,
+        "szavazat" : 9,
+        "szavazat_szaz" : 0.6
+      } ]
+    }
+  }, {
+    "maz" : "09",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 1.67,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 59,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 695,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 695,
+      "szavkorben_megjelent" : 496,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 496,
+      "szavazott_osszesen_szaz" : 71.37,
+      "szl_urna_boritek" : 495,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.61,
+      "szl_ervenyes" : 492,
+      "szl_ervenyes_szaz" : 99.39,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140729,
+        "szavazat" : 269,
+        "szavazat_szaz" : 54.67,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140799,
+        "szavazat" : 194,
+        "szavazat_szaz" : 39.43
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140538,
+        "szavazat" : 16,
+        "szavazat_szaz" : 3.25
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140274,
+        "szavazat" : 7,
+        "szavazat_szaz" : 1.42
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140890,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.81
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140701,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.41
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140678,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "09",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 3.28,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 60,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1412,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1412,
+      "szavkorben_megjelent" : 1071,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1071,
+      "szavazott_osszesen_szaz" : 75.85,
+      "szl_urna_boritek" : 1070,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 0.65,
+      "szl_ervenyes" : 1063,
+      "szl_ervenyes_szaz" : 99.35,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140637,
+        "szavazat" : 607,
+        "szavazat_szaz" : 57.1,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140801,
+        "szavazat" : 386,
+        "szavazat_szaz" : 36.31
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140521,
+        "szavazat" : 50,
+        "szavazat_szaz" : 4.7
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140924,
+        "szavazat" : 9,
+        "szavazat_szaz" : 0.85
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140339,
+        "szavazat" : 9,
+        "szavazat_szaz" : 0.85
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140395,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.19
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140425,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "09",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 82,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140743,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141004,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140619,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140340,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140652,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140392,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "09",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 4.3,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 92,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1688,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1688,
+      "szavkorben_megjelent" : 1043,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1043,
+      "szavazott_osszesen_szaz" : 61.79,
+      "szl_urna_boritek" : 1042,
+      "szl_ervenytelen" : 10,
+      "szl_ervenytelen_szaz" : 0.96,
+      "szl_ervenyes" : 1032,
+      "szl_ervenyes_szaz" : 99.04,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140782,
+        "szavazat" : 639,
+        "szavazat_szaz" : 61.92,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140653,
+        "szavazat" : 330,
+        "szavazat_szaz" : 31.98
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140594,
+        "szavazat" : 53,
+        "szavazat_szaz" : 5.14
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140457,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.78
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140549,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.19
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140885,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "09",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 3.66,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 81,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1861,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1861,
+      "szavkorben_megjelent" : 1512,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1512,
+      "szavazott_osszesen_szaz" : 81.25,
+      "szl_urna_boritek" : 1512,
+      "szl_ervenytelen" : 10,
+      "szl_ervenytelen_szaz" : 0.66,
+      "szl_ervenyes" : 1502,
+      "szl_ervenyes_szaz" : 99.34,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140513,
+        "szavazat" : 780,
+        "szavazat_szaz" : 51.93,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140649,
+        "szavazat" : 628,
+        "szavazat_szaz" : 41.81
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140714,
+        "szavazat" : 78,
+        "szavazat_szaz" : 5.19
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140342,
+        "szavazat" : 12,
+        "szavazat_szaz" : 0.8
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141065,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.27
+      } ]
+    }
+  }, {
+    "maz" : "09",
+    "evk" : "06",
+    "egyeni_jkv" : {
+      "feldar" : 1.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 80,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 79,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 79,
+      "szavkorben_megjelent" : 50,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 50,
+      "szavazott_osszesen_szaz" : 63.29,
+      "szl_urna_boritek" : 50,
+      "szl_ervenytelen" : 1,
+      "szl_ervenytelen_szaz" : 2.0,
+      "szl_ervenyes" : 49,
+      "szl_ervenyes_szaz" : 98.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140820,
+        "szavazat" : 36,
+        "szavazat_szaz" : 73.47,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140770,
+        "szavazat" : 13,
+        "szavazat_szaz" : 26.53
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140554,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140307,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "10",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 89,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140878,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140344,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140734,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140665,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 141168,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140802,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140785,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "10",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 6.67,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 119,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2299,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2299,
+      "szavkorben_megjelent" : 1915,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1915,
+      "szavazott_osszesen_szaz" : 83.3,
+      "szl_urna_boritek" : 1915,
+      "szl_ervenytelen" : 9,
+      "szl_ervenytelen_szaz" : 0.47,
+      "szl_ervenyes" : 1906,
+      "szl_ervenyes_szaz" : 99.53,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140601,
+        "szavazat" : 921,
+        "szavazat_szaz" : 48.32,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140803,
+        "szavazat" : 807,
+        "szavazat_szaz" : 42.34
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140845,
+        "szavazat" : 123,
+        "szavazat_szaz" : 6.45
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140329,
+        "szavazat" : 24,
+        "szavazat_szaz" : 1.26
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140903,
+        "szavazat" : 14,
+        "szavazat_szaz" : 0.73
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140236,
+        "szavazat" : 9,
+        "szavazat_szaz" : 0.47
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140231,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.42
+      } ]
+    }
+  }, {
+    "maz" : "10",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 2.06,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 96,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1344,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1344,
+      "szavkorben_megjelent" : 950,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 950,
+      "szavazott_osszesen_szaz" : 70.68,
+      "szl_urna_boritek" : 950,
+      "szl_ervenytelen" : 6,
+      "szl_ervenytelen_szaz" : 0.63,
+      "szl_ervenyes" : 944,
+      "szl_ervenyes_szaz" : 99.37,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140736,
+        "szavazat" : 497,
+        "szavazat_szaz" : 52.65,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140591,
+        "szavazat" : 382,
+        "szavazat_szaz" : 40.47
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140526,
+        "szavazat" : 54,
+        "szavazat_szaz" : 5.72
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140470,
+        "szavazat" : 10,
+        "szavazat_szaz" : 1.06
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140444,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.11
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140358,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "11",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 0.99,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 100,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 568,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 568,
+      "szavkorben_megjelent" : 392,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 392,
+      "szavazott_osszesen_szaz" : 69.01,
+      "szl_urna_boritek" : 392,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.77,
+      "szl_ervenyes" : 389,
+      "szl_ervenyes_szaz" : 99.23,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140711,
+        "szavazat" : 224,
+        "szavazat_szaz" : 57.58,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140609,
+        "szavazat" : 132,
+        "szavazat_szaz" : 33.93
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140508,
+        "szavazat" : 23,
+        "szavazat_szaz" : 5.91
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140256,
+        "szavazat" : 7,
+        "szavazat_szaz" : 1.8
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140979,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.77
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140219,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "11",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 1.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 80,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 659,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 659,
+      "szavkorben_megjelent" : 482,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 482,
+      "szavazott_osszesen_szaz" : 73.14,
+      "szl_urna_boritek" : 482,
+      "szl_ervenytelen" : 7,
+      "szl_ervenytelen_szaz" : 1.45,
+      "szl_ervenyes" : 475,
+      "szl_ervenyes_szaz" : 98.55,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140696,
+        "szavazat" : 246,
+        "szavazat_szaz" : 51.79,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140759,
+        "szavazat" : 164,
+        "szavazat_szaz" : 34.53
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140545,
+        "szavazat" : 58,
+        "szavazat_szaz" : 12.21
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140964,
+        "szavazat" : 5,
+        "szavazat_szaz" : 1.05
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140363,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.21
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140460,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.21
+      } ]
+    }
+  }, {
+    "maz" : "11",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 5.56,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 5,
+      "norm_szk_db" : 89,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2815,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2815,
+      "szavkorben_megjelent" : 1886,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1886,
+      "szavazott_osszesen_szaz" : 67.0,
+      "szl_urna_boritek" : 1885,
+      "szl_ervenytelen" : 14,
+      "szl_ervenytelen_szaz" : 0.74,
+      "szl_ervenyes" : 1871,
+      "szl_ervenyes_szaz" : 99.26,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140843,
+        "szavazat" : 962,
+        "szavazat_szaz" : 51.42,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140671,
+        "szavazat" : 788,
+        "szavazat_szaz" : 42.12
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140536,
+        "szavazat" : 109,
+        "szavazat_szaz" : 5.83
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140663,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.37
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 141109,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.11
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 141106,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.11
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 141152,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.05
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141148,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "11",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 8.25,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 96,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4481,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4481,
+      "szavkorben_megjelent" : 3356,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3356,
+      "szavazott_osszesen_szaz" : 74.89,
+      "szl_urna_boritek" : 3337,
+      "szl_ervenytelen" : 12,
+      "szl_ervenytelen_szaz" : 0.36,
+      "szl_ervenyes" : 3325,
+      "szl_ervenyes_szaz" : 99.64,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140702,
+        "szavazat" : 1716,
+        "szavazat_szaz" : 51.61,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140812,
+        "szavazat" : 1373,
+        "szavazat_szaz" : 41.29
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140495,
+        "szavazat" : 210,
+        "szavazat_szaz" : 6.32
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140285,
+        "szavazat" : 17,
+        "szavazat_szaz" : 0.51
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140222,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.15
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140480,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.12
+      } ]
+    }
+  }, {
+    "maz" : "12",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 3.49,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 85,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2085,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2085,
+      "szavkorben_megjelent" : 1744,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1744,
+      "szavazott_osszesen_szaz" : 83.65,
+      "szl_urna_boritek" : 1744,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.17,
+      "szl_ervenyes" : 1741,
+      "szl_ervenyes_szaz" : 99.83,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140651,
+        "szavazat" : 1007,
+        "szavazat_szaz" : 57.84,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140804,
+        "szavazat" : 625,
+        "szavazat_szaz" : 35.9
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140662,
+        "szavazat" : 72,
+        "szavazat_szaz" : 4.14
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140299,
+        "szavazat" : 20,
+        "szavazat_szaz" : 1.15
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140952,
+        "szavazat" : 17,
+        "szavazat_szaz" : 0.98
+      } ]
+    }
+  }, {
+    "maz" : "12",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 3.03,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 98,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1605,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1605,
+      "szavkorben_megjelent" : 1256,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1256,
+      "szavazott_osszesen_szaz" : 78.26,
+      "szl_urna_boritek" : 1256,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.24,
+      "szl_ervenyes" : 1253,
+      "szl_ervenyes_szaz" : 99.76,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140775,
+        "szavazat" : 597,
+        "szavazat_szaz" : 47.65,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140625,
+        "szavazat" : 568,
+        "szavazat_szaz" : 45.33
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140656,
+        "szavazat" : 72,
+        "szavazat_szaz" : 5.75
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140301,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.8
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140981,
+        "szavazat" : 6,
+        "szavazat_szaz" : 0.48
+      } ]
+    }
+  }, {
+    "maz" : "12",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 3.67,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 108,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2306,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2306,
+      "szavkorben_megjelent" : 1844,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1844,
+      "szavazott_osszesen_szaz" : 79.97,
+      "szl_urna_boritek" : 1844,
+      "szl_ervenytelen" : 19,
+      "szl_ervenytelen_szaz" : 1.03,
+      "szl_ervenyes" : 1825,
+      "szl_ervenyes_szaz" : 98.97,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140564,
+        "szavazat" : 1000,
+        "szavazat_szaz" : 54.79,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140808,
+        "szavazat" : 673,
+        "szavazat_szaz" : 36.88
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140577,
+        "szavazat" : 121,
+        "szavazat_szaz" : 6.63
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140365,
+        "szavazat" : 18,
+        "szavazat_szaz" : 0.99
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140911,
+        "szavazat" : 13,
+        "szavazat_szaz" : 0.71
+      } ]
+    }
+  }, {
+    "maz" : "13",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 7.14,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 111,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1769,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1769,
+      "szavkorben_megjelent" : 1368,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1368,
+      "szavazott_osszesen_szaz" : 77.33,
+      "szl_urna_boritek" : 1363,
+      "szl_ervenytelen" : 12,
+      "szl_ervenytelen_szaz" : 0.88,
+      "szl_ervenyes" : 1351,
+      "szl_ervenyes_szaz" : 99.12,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140687,
+        "szavazat" : 683,
+        "szavazat_szaz" : 50.56,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140650,
+        "szavazat" : 532,
+        "szavazat_szaz" : 39.38
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140646,
+        "szavazat" : 128,
+        "szavazat_szaz" : 9.47
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140247,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.59
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140865,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "13",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 9.16,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 12,
+      "norm_szk_db" : 130,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 4648,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 4648,
+      "szavkorben_megjelent" : 3775,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 3775,
+      "szavazott_osszesen_szaz" : 81.22,
+      "szl_urna_boritek" : 3772,
+      "szl_ervenytelen" : 19,
+      "szl_ervenytelen_szaz" : 0.5,
+      "szl_ervenyes" : 3753,
+      "szl_ervenyes_szaz" : 99.5,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140628,
+        "szavazat" : 1768,
+        "szavazat_szaz" : 47.11,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140735,
+        "szavazat" : 1541,
+        "szavazat_szaz" : 41.06
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140767,
+        "szavazat" : 393,
+        "szavazat_szaz" : 10.47
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140367,
+        "szavazat" : 26,
+        "szavazat_szaz" : 0.69
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140418,
+        "szavazat" : 18,
+        "szavazat_szaz" : 0.48
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140447,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.19
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 71,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140543,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141134,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140788,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140570,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140505,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 87,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140630,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140810,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140382,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140972,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140679,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 72,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140914,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140842,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140347,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140275,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140368,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140698,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140612,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 81,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140902,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140233,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140641,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140349,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140535,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140722,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 70,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140887,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140500,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140477,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140224,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140821,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140318,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140557,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "06",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 73,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140939,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140848,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140531,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140585,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140475,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "07",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 78,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140881,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140561,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140621,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140715,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140300,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "08",
+    "egyeni_jkv" : {
+      "feldar" : 5.19,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 76,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2534,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2534,
+      "szavkorben_megjelent" : 2064,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2064,
+      "szavazott_osszesen_szaz" : 81.45,
+      "szl_urna_boritek" : 2064,
+      "szl_ervenytelen" : 10,
+      "szl_ervenytelen_szaz" : 0.48,
+      "szl_ervenyes" : 2054,
+      "szl_ervenyes_szaz" : 99.52,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140634,
+        "szavazat" : 1139,
+        "szavazat_szaz" : 55.45,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140694,
+        "szavazat" : 732,
+        "szavazat_szaz" : 35.64
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140824,
+        "szavazat" : 129,
+        "szavazat_szaz" : 6.28
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140918,
+        "szavazat" : 24,
+        "szavazat_szaz" : 1.17
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140212,
+        "szavazat" : 24,
+        "szavazat_szaz" : 1.17
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140474,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.19
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140434,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.1
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "09",
+    "egyeni_jkv" : {
+      "feldar" : 1.28,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 77,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 153,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 153,
+      "szavkorben_megjelent" : 119,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 119,
+      "szavazott_osszesen_szaz" : 77.78,
+      "szl_urna_boritek" : 119,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 119,
+      "szl_ervenyes_szaz" : 100.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140566,
+        "szavazat" : 52,
+        "szavazat_szaz" : 43.7,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140851,
+        "szavazat" : 49,
+        "szavazat_szaz" : 41.18
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140493,
+        "szavazat" : 12,
+        "szavazat_szaz" : 10.08
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140866,
+        "szavazat" : 2,
+        "szavazat_szaz" : 1.68
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140270,
+        "szavazat" : 2,
+        "szavazat_szaz" : 1.68
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140904,
+        "szavazat" : 2,
+        "szavazat_szaz" : 1.68
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140458,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "10",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 69,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140524,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140724,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140378,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140889,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140352,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140381,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140537,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "11",
+    "egyeni_jkv" : {
+      "feldar" : 2.41,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 82,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1634,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1634,
+      "szavkorben_megjelent" : 1420,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1420,
+      "szavazott_osszesen_szaz" : 86.9,
+      "szl_urna_boritek" : 1420,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.21,
+      "szl_ervenyes" : 1417,
+      "szl_ervenyes_szaz" : 99.79,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140593,
+        "szavazat" : 812,
+        "szavazat_szaz" : 57.3,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140792,
+        "szavazat" : 500,
+        "szavazat_szaz" : 35.29
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140510,
+        "szavazat" : 86,
+        "szavazat_szaz" : 6.07
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140322,
+        "szavazat" : 12,
+        "szavazat_szaz" : 0.85
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140892,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.49
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "12",
+    "egyeni_jkv" : {
+      "feldar" : 2.47,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 80,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1277,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1277,
+      "szavkorben_megjelent" : 826,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 826,
+      "szavazott_osszesen_szaz" : 64.68,
+      "szl_urna_boritek" : 826,
+      "szl_ervenytelen" : 8,
+      "szl_ervenytelen_szaz" : 0.97,
+      "szl_ervenyes" : 818,
+      "szl_ervenyes_szaz" : 99.03,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140750,
+        "szavazat" : 375,
+        "szavazat_szaz" : 45.84,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140626,
+        "szavazat" : 369,
+        "szavazat_szaz" : 45.11
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140479,
+        "szavazat" : 57,
+        "szavazat_szaz" : 6.97
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140397,
+        "szavazat" : 10,
+        "szavazat_szaz" : 1.22
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140958,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.86
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140400,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "13",
+    "egyeni_jkv" : {
+      "feldar" : 1.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 1,
+      "norm_szk_db" : 80,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 842,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 842,
+      "szavkorben_megjelent" : 718,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 718,
+      "szavazott_osszesen_szaz" : 85.27,
+      "szl_urna_boritek" : 715,
+      "szl_ervenytelen" : 2,
+      "szl_ervenytelen_szaz" : 0.28,
+      "szl_ervenyes" : 713,
+      "szl_ervenyes_szaz" : 99.72,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140672,
+        "szavazat" : 359,
+        "szavazat_szaz" : 50.35,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140809,
+        "szavazat" : 308,
+        "szavazat_szaz" : 43.2
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140525,
+        "szavazat" : 40,
+        "szavazat_szaz" : 5.61
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140393,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.42
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140868,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.28
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140333,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.14
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140864,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "14",
+    "evk" : "14",
+    "egyeni_jkv" : {
+      "feldar" : 10.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 9,
+      "norm_szk_db" : 87,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 5865,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 5865,
+      "szavkorben_megjelent" : 4376,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 4376,
+      "szavazott_osszesen_szaz" : 74.61,
+      "szl_urna_boritek" : 4375,
+      "szl_ervenytelen" : 18,
+      "szl_ervenytelen_szaz" : 0.41,
+      "szl_ervenyes" : 4357,
+      "szl_ervenyes_szaz" : 99.59,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140640,
+        "szavazat" : 2062,
+        "szavazat_szaz" : 47.33,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140703,
+        "szavazat" : 1857,
+        "szavazat_szaz" : 42.62
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140506,
+        "szavazat" : 403,
+        "szavazat_szaz" : 9.25
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140298,
+        "szavazat" : 35,
+        "szavazat_szaz" : 0.8
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140974,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "15",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 9.64,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 82,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 3465,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 3465,
+      "szavkorben_megjelent" : 2625,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2625,
+      "szavazott_osszesen_szaz" : 75.76,
+      "szl_urna_boritek" : 2625,
+      "szl_ervenytelen" : 10,
+      "szl_ervenytelen_szaz" : 0.38,
+      "szl_ervenyes" : 2615,
+      "szl_ervenyes_szaz" : 99.62,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140627,
+        "szavazat" : 1355,
+        "szavazat_szaz" : 51.82,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140747,
+        "szavazat" : 1018,
+        "szavazat_szaz" : 38.93
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140690,
+        "szavazat" : 177,
+        "szavazat_szaz" : 6.77
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140375,
+        "szavazat" : 37,
+        "szavazat_szaz" : 1.41
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140905,
+        "szavazat" : 18,
+        "szavazat_szaz" : 0.69
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140684,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.27
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140278,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.11
+      } ]
+    }
+  }, {
+    "maz" : "15",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 13.16,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 15,
+      "norm_szk_db" : 113,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 3586,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 3586,
+      "szavkorben_megjelent" : 2545,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2545,
+      "szavazott_osszesen_szaz" : 70.97,
+      "szl_urna_boritek" : 2545,
+      "szl_ervenytelen" : 42,
+      "szl_ervenytelen_szaz" : 1.65,
+      "szl_ervenyes" : 2503,
+      "szl_ervenyes_szaz" : 98.35,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140753,
+        "szavazat" : 1224,
+        "szavazat_szaz" : 48.9,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140568,
+        "szavazat" : 1023,
+        "szavazat_szaz" : 40.87
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140587,
+        "szavazat" : 125,
+        "szavazat_szaz" : 4.99
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140213,
+        "szavazat" : 99,
+        "szavazat_szaz" : 3.96
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140211,
+        "szavazat" : 24,
+        "szavazat_szaz" : 0.96
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140281,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.32
+      } ]
+    }
+  }, {
+    "maz" : "15",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 10.08,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 12,
+      "norm_szk_db" : 118,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 3434,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 3434,
+      "szavkorben_megjelent" : 2512,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2512,
+      "szavazott_osszesen_szaz" : 73.15,
+      "szl_urna_boritek" : 2511,
+      "szl_ervenytelen" : 21,
+      "szl_ervenytelen_szaz" : 0.84,
+      "szl_ervenyes" : 2490,
+      "szl_ervenyes_szaz" : 99.16,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140829,
+        "szavazat" : 1249,
+        "szavazat_szaz" : 50.16,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140699,
+        "szavazat" : 1014,
+        "szavazat_szaz" : 40.72
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140473,
+        "szavazat" : 196,
+        "szavazat_szaz" : 7.87
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140284,
+        "szavazat" : 17,
+        "szavazat_szaz" : 0.68
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140424,
+        "szavazat" : 14,
+        "szavazat_szaz" : 0.56
+      } ]
+    }
+  }, {
+    "maz" : "15",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 7.08,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 8,
+      "norm_szk_db" : 112,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2618,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2618,
+      "szavkorben_megjelent" : 2036,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2036,
+      "szavazott_osszesen_szaz" : 77.77,
+      "szl_urna_boritek" : 2035,
+      "szl_ervenytelen" : 9,
+      "szl_ervenytelen_szaz" : 0.44,
+      "szl_ervenyes" : 2026,
+      "szl_ervenyes_szaz" : 99.56,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140717,
+        "szavazat" : 1036,
+        "szavazat_szaz" : 51.14,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140534,
+        "szavazat" : 886,
+        "szavazat_szaz" : 43.73
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140488,
+        "szavazat" : 56,
+        "szavazat_szaz" : 2.76
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140316,
+        "szavazat" : 31,
+        "szavazat_szaz" : 1.53
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140989,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.49
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140942,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.25
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140255,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140396,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "16",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 2.5,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 79,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1449,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1449,
+      "szavkorben_megjelent" : 1144,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1144,
+      "szavazott_osszesen_szaz" : 78.95,
+      "szl_urna_boritek" : 1144,
+      "szl_ervenytelen" : 5,
+      "szl_ervenytelen_szaz" : 0.44,
+      "szl_ervenyes" : 1139,
+      "szl_ervenyes_szaz" : 99.56,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140760,
+        "szavazat" : 726,
+        "szavazat_szaz" : 63.74,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140833,
+        "szavazat" : 355,
+        "szavazat_szaz" : 31.17
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140692,
+        "szavazat" : 45,
+        "szavazat_szaz" : 3.95
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140876,
+        "szavazat" : 7,
+        "szavazat_szaz" : 0.61
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140348,
+        "szavazat" : 6,
+        "szavazat_szaz" : 0.53
+      } ]
+    }
+  }, {
+    "maz" : "16",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 2.22,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 89,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 840,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 840,
+      "szavkorben_megjelent" : 618,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 618,
+      "szavazott_osszesen_szaz" : 73.57,
+      "szl_urna_boritek" : 618,
+      "szl_ervenytelen" : 5,
+      "szl_ervenytelen_szaz" : 0.81,
+      "szl_ervenyes" : 613,
+      "szl_ervenyes_szaz" : 99.19,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140539,
+        "szavazat" : 311,
+        "szavazat_szaz" : 50.73,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140774,
+        "szavazat" : 275,
+        "szavazat_szaz" : 44.86
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140466,
+        "szavazat" : 25,
+        "szavazat_szaz" : 4.08
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140297,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.33
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140258,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "16",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 98,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140834,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140370,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140502,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140631,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140700,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140838,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "16",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 3.39,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 4,
+      "norm_szk_db" : 117,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 473,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 473,
+      "szavkorben_megjelent" : 344,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 344,
+      "szavazott_osszesen_szaz" : 72.73,
+      "szl_urna_boritek" : 344,
+      "szl_ervenytelen" : 4,
+      "szl_ervenytelen_szaz" : 1.16,
+      "szl_ervenyes" : 340,
+      "szl_ervenyes_szaz" : 98.84,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140840,
+        "szavazat" : 231,
+        "szavazat_szaz" : 67.94,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140590,
+        "szavazat" : 87,
+        "szavazat_szaz" : 25.59
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140610,
+        "szavazat" : 18,
+        "szavazat_szaz" : 5.29
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140478,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.88
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140245,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.29
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 141035,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 141083,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140391,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "16",
+    "evk" : "05",
+    "egyeni_jkv" : {
+      "feldar" : 5.21,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 5,
+      "norm_szk_db" : 95,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 3803,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 3803,
+      "szavkorben_megjelent" : 2745,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2745,
+      "szavazott_osszesen_szaz" : 72.18,
+      "szl_urna_boritek" : 2744,
+      "szl_ervenytelen" : 33,
+      "szl_ervenytelen_szaz" : 1.2,
+      "szl_ervenyes" : 2711,
+      "szl_ervenyes_szaz" : 98.8,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140704,
+        "szavazat" : 1281,
+        "szavazat_szaz" : 47.25,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140668,
+        "szavazat" : 1195,
+        "szavazat_szaz" : 44.08
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140597,
+        "szavazat" : 221,
+        "szavazat_szaz" : 8.15
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140403,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.37
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140346,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.15
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 141096,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "16",
+    "evk" : "06",
+    "egyeni_jkv" : {
+      "feldar" : 2.27,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 2,
+      "norm_szk_db" : 87,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1004,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1004,
+      "szavkorben_megjelent" : 709,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 709,
+      "szavazott_osszesen_szaz" : 70.62,
+      "szl_urna_boritek" : 709,
+      "szl_ervenytelen" : 10,
+      "szl_ervenytelen_szaz" : 1.41,
+      "szl_ervenyes" : 699,
+      "szl_ervenyes_szaz" : 98.59,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140673,
+        "szavazat" : 332,
+        "szavazat_szaz" : 47.5,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140728,
+        "szavazat" : 319,
+        "szavazat_szaz" : 45.64
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140660,
+        "szavazat" : 35,
+        "szavazat_szaz" : 5.01
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140273,
+        "szavazat" : 9,
+        "szavazat_szaz" : 1.29
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140929,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.43
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140190,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.14
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140242,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140359,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "17",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 3.66,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 81,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1196,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1196,
+      "szavkorben_megjelent" : 955,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 955,
+      "szavazott_osszesen_szaz" : 79.85,
+      "szl_urna_boritek" : 955,
+      "szl_ervenytelen" : 5,
+      "szl_ervenytelen_szaz" : 0.52,
+      "szl_ervenyes" : 950,
+      "szl_ervenyes_szaz" : 99.48,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140737,
+        "szavazat" : 469,
+        "szavazat_szaz" : 49.37,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140815,
+        "szavazat" : 343,
+        "szavazat_szaz" : 36.11
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140648,
+        "szavazat" : 125,
+        "szavazat_szaz" : 13.16
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140899,
+        "szavazat" : 8,
+        "szavazat_szaz" : 0.84
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140320,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.53
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140578,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "17",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 8.04,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 9,
+      "norm_szk_db" : 111,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2714,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2714,
+      "szavkorben_megjelent" : 1996,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1996,
+      "szavazott_osszesen_szaz" : 73.54,
+      "szl_urna_boritek" : 1995,
+      "szl_ervenytelen" : 16,
+      "szl_ervenytelen_szaz" : 0.8,
+      "szl_ervenyes" : 1979,
+      "szl_ervenyes_szaz" : 99.2,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140826,
+        "szavazat" : 967,
+        "szavazat_szaz" : 48.86,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140604,
+        "szavazat" : 854,
+        "szavazat_szaz" : 43.15
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140523,
+        "szavazat" : 138,
+        "szavazat_szaz" : 6.97
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140288,
+        "szavazat" : 17,
+        "szavazat_szaz" : 0.86
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140485,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140710,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.05
+      } ]
+    }
+  }, {
+    "maz" : "17",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 6.02,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 5,
+      "norm_szk_db" : 82,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1443,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1443,
+      "szavkorben_megjelent" : 1016,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1016,
+      "szavazott_osszesen_szaz" : 70.41,
+      "szl_urna_boritek" : 1016,
+      "szl_ervenytelen" : 11,
+      "szl_ervenytelen_szaz" : 1.08,
+      "szl_ervenyes" : 1005,
+      "szl_ervenyes_szaz" : 98.92,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140723,
+        "szavazat" : 586,
+        "szavazat_szaz" : 58.31,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140669,
+        "szavazat" : 363,
+        "szavazat_szaz" : 36.12
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140453,
+        "szavazat" : 49,
+        "szavazat_szaz" : 4.88
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140295,
+        "szavazat" : 6,
+        "szavazat_szaz" : 0.6
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140489,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140435,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "18",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 0.0,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 0,
+      "norm_szk_db" : 84,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "0",
+      "vp_belf_njben" : 0,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 0,
+      "szavkorben_megjelent" : 0,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 0,
+      "szavazott_osszesen_szaz" : 0.0,
+      "szl_urna_boritek" : 0,
+      "szl_ervenytelen" : 0,
+      "szl_ervenytelen_szaz" : 0.0,
+      "szl_ervenyes" : 0,
+      "szl_ervenyes_szaz" : 0.0,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140738,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140504,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140188,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140933,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140519,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "18",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 14.63,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 18,
+      "norm_szk_db" : 122,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 5341,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 5341,
+      "szavkorben_megjelent" : 4470,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 4470,
+      "szavazott_osszesen_szaz" : 83.69,
+      "szl_urna_boritek" : 4470,
+      "szl_ervenytelen" : 24,
+      "szl_ervenytelen_szaz" : 0.54,
+      "szl_ervenyes" : 4446,
+      "szl_ervenyes_szaz" : 99.46,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140739,
+        "szavazat" : 2188,
+        "szavazat_szaz" : 49.21,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140569,
+        "szavazat" : 1881,
+        "szavazat_szaz" : 42.31
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140596,
+        "szavazat" : 269,
+        "szavazat_szaz" : 6.05
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 141056,
+        "szavazat" : 69,
+        "szavazat_szaz" : 1.55
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140357,
+        "szavazat" : 39,
+        "szavazat_szaz" : 0.88
+      } ]
+    }
+  }, {
+    "maz" : "18",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 14.91,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 24,
+      "norm_szk_db" : 160,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 6284,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 6284,
+      "szavkorben_megjelent" : 5110,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 5110,
+      "szavazott_osszesen_szaz" : 81.32,
+      "szl_urna_boritek" : 5109,
+      "szl_ervenytelen" : 33,
+      "szl_ervenytelen_szaz" : 0.65,
+      "szl_ervenyes" : 5076,
+      "szl_ervenyes_szaz" : 99.35,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140855,
+        "szavazat" : 2653,
+        "szavazat_szaz" : 52.27,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140575,
+        "szavazat" : 2051,
+        "szavazat_szaz" : 40.41
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140464,
+        "szavazat" : 308,
+        "szavazat_szaz" : 6.07
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140586,
+        "szavazat" : 50,
+        "szavazat_szaz" : 0.99
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140311,
+        "szavazat" : 14,
+        "szavazat_szaz" : 0.28
+      } ]
+    }
+  }, {
+    "maz" : "19",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 3.23,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 3,
+      "norm_szk_db" : 92,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1118,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1118,
+      "szavkorben_megjelent" : 957,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 957,
+      "szavazott_osszesen_szaz" : 85.6,
+      "szl_urna_boritek" : 957,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.31,
+      "szl_ervenyes" : 954,
+      "szl_ervenyes_szaz" : 99.69,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140608,
+        "szavazat" : 503,
+        "szavazat_szaz" : 52.73,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140755,
+        "szavazat" : 387,
+        "szavazat_szaz" : 40.57
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140512,
+        "szavazat" : 58,
+        "szavazat_szaz" : 6.08
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140384,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.42
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140875,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.21
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140857,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "19",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 10.2,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 10,
+      "norm_szk_db" : 97,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2527,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2527,
+      "szavkorben_megjelent" : 2061,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2061,
+      "szavazott_osszesen_szaz" : 81.56,
+      "szl_urna_boritek" : 2061,
+      "szl_ervenytelen" : 12,
+      "szl_ervenytelen_szaz" : 0.58,
+      "szl_ervenyes" : 2049,
+      "szl_ervenyes_szaz" : 99.42,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140689,
+        "szavazat" : 1043,
+        "szavazat_szaz" : 50.9,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140837,
+        "szavazat" : 831,
+        "szavazat_szaz" : 40.56
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140742,
+        "szavazat" : 127,
+        "szavazat_szaz" : 6.2
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140407,
+        "szavazat" : 31,
+        "szavazat_szaz" : 1.51
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140944,
+        "szavazat" : 15,
+        "szavazat_szaz" : 0.73
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 141027,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.1
+      } ]
+    }
+  }, {
+    "maz" : "19",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 9.48,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 11,
+      "norm_szk_db" : 115,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1762,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1762,
+      "szavkorben_megjelent" : 1451,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 1451,
+      "szavazott_osszesen_szaz" : 82.35,
+      "szl_urna_boritek" : 1450,
+      "szl_ervenytelen" : 3,
+      "szl_ervenytelen_szaz" : 0.21,
+      "szl_ervenyes" : 1447,
+      "szl_ervenyes_szaz" : 99.79,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140761,
+        "szavazat" : 685,
+        "szavazat_szaz" : 47.34,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140787,
+        "szavazat" : 683,
+        "szavazat_szaz" : 47.2
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140482,
+        "szavazat" : 68,
+        "szavazat_szaz" : 4.7
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140321,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.28
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 141000,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.28
+      }, {
+        "szavlap_sorsz" : 8,
+        "ej_id" : 140210,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.14
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140411,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.07
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140928,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "19",
+    "evk" : "04",
+    "egyeni_jkv" : {
+      "feldar" : 7.03,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 9,
+      "norm_szk_db" : 127,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 2918,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 2918,
+      "szavkorben_megjelent" : 2244,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 2244,
+      "szavazott_osszesen_szaz" : 76.9,
+      "szl_urna_boritek" : 2245,
+      "szl_ervenytelen" : 27,
+      "szl_ervenytelen_szaz" : 1.2,
+      "szl_ervenyes" : 2218,
+      "szl_ervenyes_szaz" : 98.8,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140752,
+        "szavazat" : 1115,
+        "szavazat_szaz" : 50.27,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140558,
+        "szavazat" : 935,
+        "szavazat_szaz" : 42.16
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140550,
+        "szavazat" : 137,
+        "szavazat_szaz" : 6.18
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140279,
+        "szavazat" : 18,
+        "szavazat_szaz" : 0.81
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140987,
+        "szavazat" : 10,
+        "szavazat_szaz" : 0.45
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140433,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.14
+      } ]
+    }
+  }, {
+    "maz" : "20",
+    "evk" : "01",
+    "egyeni_jkv" : {
+      "feldar" : 21.53,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 31,
+      "norm_szk_db" : 143,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 8819,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 8819,
+      "szavkorben_megjelent" : 7310,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 7310,
+      "szavazott_osszesen_szaz" : 82.89,
+      "szl_urna_boritek" : 7301,
+      "szl_ervenytelen" : 56,
+      "szl_ervenytelen_szaz" : 0.77,
+      "szl_ervenyes" : 7245,
+      "szl_ervenyes_szaz" : 99.23,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140584,
+        "szavazat" : 3568,
+        "szavazat_szaz" : 49.25,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140796,
+        "szavazat" : 3210,
+        "szavazat_szaz" : 44.31
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140492,
+        "szavazat" : 311,
+        "szavazat_szaz" : 4.29
+      }, {
+        "szavlap_sorsz" : 7,
+        "ej_id" : 140305,
+        "szavazat" : 61,
+        "szavazat_szaz" : 0.84
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140836,
+        "szavazat" : 50,
+        "szavazat_szaz" : 0.69
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 141071,
+        "szavazat" : 45,
+        "szavazat_szaz" : 0.62
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140229,
+        "szavazat" : 0,
+        "szavazat_szaz" : 0.0
+      } ]
+    }
+  }, {
+    "maz" : "20",
+    "evk" : "02",
+    "egyeni_jkv" : {
+      "feldar" : 4.14,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 6,
+      "norm_szk_db" : 144,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1083,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1083,
+      "szavkorben_megjelent" : 862,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 862,
+      "szavazott_osszesen_szaz" : 79.59,
+      "szl_urna_boritek" : 862,
+      "szl_ervenytelen" : 6,
+      "szl_ervenytelen_szaz" : 0.7,
+      "szl_ervenyes" : 856,
+      "szl_ervenyes_szaz" : 99.3,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140786,
+        "szavazat" : 455,
+        "szavazat_szaz" : 53.15,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 6,
+        "ej_id" : 140632,
+        "szavazat" : 334,
+        "szavazat_szaz" : 39.02
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140661,
+        "szavazat" : 59,
+        "szavazat_szaz" : 6.89
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140374,
+        "szavazat" : 4,
+        "szavazat_szaz" : 0.47
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140872,
+        "szavazat" : 3,
+        "szavazat_szaz" : 0.35
+      }, {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140999,
+        "szavazat" : 1,
+        "szavazat_szaz" : 0.12
+      } ]
+    }
+  }, {
+    "maz" : "20",
+    "evk" : "03",
+    "egyeni_jkv" : {
+      "feldar" : 5.11,
+      "jogeros" : "N",
+      "feldolg_norm_szk_db" : 7,
+      "norm_szk_db" : 136,
+      "feldolg_szaml_szk_db" : 0,
+      "ujraszam_erintett" : "N",
+      "eredm" : "1",
+      "vp_belf_njben" : 1061,
+      "vp_atjel" : 0,
+      "vp_kulkepv" : 0,
+      "vp_osszes" : 1061,
+      "szavkorben_megjelent" : 839,
+      "megjel_kuvi_atjel" : 0,
+      "szavazott_osszesen" : 839,
+      "szavazott_osszesen_szaz" : 79.08,
+      "szl_urna_boritek" : 839,
+      "szl_ervenytelen" : 5,
+      "szl_ervenytelen_szaz" : 0.6,
+      "szl_ervenyes" : 834,
+      "szl_ervenyes_szaz" : 99.4,
+      "tetelek" : [ {
+        "szavlap_sorsz" : 4,
+        "ej_id" : 140551,
+        "szavazat" : 392,
+        "szavazat_szaz" : 47.0,
+        "mandatum" : 1
+      }, {
+        "szavlap_sorsz" : 3,
+        "ej_id" : 140757,
+        "szavazat" : 363,
+        "szavazat_szaz" : 43.53
+      }, {
+        "szavlap_sorsz" : 1,
+        "ej_id" : 140490,
+        "szavazat" : 72,
+        "szavazat_szaz" : 8.63
+      }, {
+        "szavlap_sorsz" : 2,
+        "ej_id" : 140237,
+        "szavazat" : 5,
+        "szavazat_szaz" : 0.6
+      }, {
+        "szavlap_sorsz" : 5,
+        "ej_id" : 140406,
+        "szavazat" : 2,
+        "szavazat_szaz" : 0.24
+      } ]
+    }
+  } ]
+}

@@ -1,0 +1,2923 @@
+{
+  "PvOnHeader" : {
+    "generated" : "2026-04-12T22:43:43+02:00",
+    "val_dat" : "2026-04-12T00:00:00+02:00",
+    "vl_id" : 467,
+    "nvv_id" : 542
+  },
+  "list" : [ {
+    "oszint" : "5",
+    "feldar" : 91.9,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 6385397,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_level" : 494244,
+    "vp_osszes" : 6879641,
+    "szavkorben_megjelent" : 5041923,
+    "beerkezett_boritekok" : 0,
+    "level_ervenyes_irat" : 259105,
+    "szavazott_osszesen" : 5301028,
+    "szavazott_osszesen_szaz" : 77.05,
+    "szl_urna_boritek" : 5110624,
+    "szl_ervenytelen" : 29862,
+    "szl_ervenytelen_szaz" : 0.58,
+    "szl_ervenyes" : 5080762,
+    "szl_ervenyes_szaz" : 99.42,
+    "partlistara_szl_ervenyes" : 5046378,
+    "partlistara_szl_ervenyes_szaz" : 99.32,
+    "nemzlistara_szl_ervenyes" : 34384,
+    "nemzlistara_szl_ervenyes_szaz" : 0.68,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "level_szavazat" : 7039,
+      "level_szavazat_szaz" : 9.98,
+      "hazai_szavazat" : 2722506,
+      "hazai_szavazat_szaz" : 54.71,
+      "osszes_szavazat" : 2729545,
+      "osszes_szavazat_szaz" : 53.72,
+      "osszes_szavazat_partlistas_szaz" : 54.09,
+      "mandatum" : 44,
+      "mandatum_szaz" : 47.31
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "level_szavazat" : 62189,
+      "level_szavazat_szaz" : 88.15,
+      "hazai_szavazat" : 1851890,
+      "hazai_szavazat_szaz" : 37.22,
+      "osszes_szavazat" : 1914079,
+      "osszes_szavazat_szaz" : 37.67,
+      "osszes_szavazat_partlistas_szaz" : 37.93,
+      "mandatum" : 42,
+      "mandatum_szaz" : 45.16
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "level_szavazat" : 986,
+      "level_szavazat_szaz" : 1.4,
+      "hazai_szavazat" : 299600,
+      "hazai_szavazat_szaz" : 6.02,
+      "osszes_szavazat" : 300586,
+      "osszes_szavazat_szaz" : 5.92,
+      "osszes_szavazat_partlistas_szaz" : 5.96,
+      "mandatum" : 7,
+      "mandatum_szaz" : 7.53
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "level_szavazat" : 142,
+      "level_szavazat_szaz" : 0.2,
+      "hazai_szavazat" : 60073,
+      "hazai_szavazat_szaz" : 1.21,
+      "osszes_szavazat" : 60215,
+      "osszes_szavazat_szaz" : 1.19,
+      "osszes_szavazat_partlistas_szaz" : 1.19,
+      "szoszolo" : false
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "level_szavazat" : 191,
+      "level_szavazat_szaz" : 0.27,
+      "hazai_szavazat" : 41762,
+      "hazai_szavazat_szaz" : 0.84,
+      "osszes_szavazat" : 41953,
+      "osszes_szavazat_szaz" : 0.83,
+      "osszes_szavazat_partlistas_szaz" : 0.83,
+      "szoszolo" : false
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 36615,
+      "hazai_szavazat" : 15634,
+      "hazai_szavazat_szaz" : 45.47,
+      "osszes_szavazat" : 15634,
+      "osszes_szavazat_szaz" : 0.31,
+      "osszes_szavazat_nemzlistas_szaz" : 45.47,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 18880,
+      "hazai_szavazat" : 15160,
+      "hazai_szavazat_szaz" : 44.09,
+      "osszes_szavazat" : 15160,
+      "osszes_szavazat_szaz" : 0.3,
+      "osszes_szavazat_nemzlistas_szaz" : 44.09,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1377,
+      "hazai_szavazat" : 1081,
+      "hazai_szavazat_szaz" : 3.14,
+      "osszes_szavazat" : 1081,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 3.14,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 1018,
+      "hazai_szavazat" : 800,
+      "hazai_szavazat_szaz" : 2.33,
+      "osszes_szavazat" : 800,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 2.33,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 698,
+      "hazai_szavazat" : 413,
+      "hazai_szavazat_szaz" : 1.2,
+      "osszes_szavazat" : 413,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.2,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 632,
+      "hazai_szavazat" : 364,
+      "hazai_szavazat_szaz" : 1.06,
+      "osszes_szavazat" : 364,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.06,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 545,
+      "hazai_szavazat" : 322,
+      "hazai_szavazat_szaz" : 0.94,
+      "osszes_szavazat" : 322,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.94,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "vpOsszesNemz" : 224,
+      "hazai_szavazat" : 172,
+      "hazai_szavazat_szaz" : 0.5,
+      "osszes_szavazat" : 172,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.5,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 225,
+      "hazai_szavazat" : 136,
+      "hazai_szavazat_szaz" : 0.4,
+      "osszes_szavazat" : 136,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.4,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 168,
+      "hazai_szavazat" : 124,
+      "hazai_szavazat_szaz" : 0.36,
+      "osszes_szavazat" : 124,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.36,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 150,
+      "hazai_szavazat" : 91,
+      "hazai_szavazat_szaz" : 0.26,
+      "osszes_szavazat" : 91,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.26,
+      "szoszolo" : true
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 132,
+      "hazai_szavazat" : 87,
+      "hazai_szavazat_szaz" : 0.25,
+      "osszes_szavazat" : 87,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.25,
+      "szoszolo" : true
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "01",
+    "feldar" : 88.73,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 1037345,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 1037345,
+    "szavkorben_megjelent" : 849961,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 849961,
+    "szavazott_osszesen_szaz" : 81.94,
+    "szl_urna_boritek" : 849585,
+    "szl_ervenytelen" : 3503,
+    "szl_ervenytelen_szaz" : 0.41,
+    "szl_ervenyes" : 846082,
+    "szl_ervenyes_szaz" : 99.59,
+    "partlistara_szl_ervenyes" : 844593,
+    "partlistara_szl_ervenyes_szaz" : 99.82,
+    "nemzlistara_szl_ervenyes" : 1489,
+    "nemzlistara_szl_ervenyes_szaz" : 0.18,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 533475,
+      "osszes_szavazat_szaz" : 63.05,
+      "osszes_szavazat_partlistas_szaz" : 63.16
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 244394,
+      "osszes_szavazat_szaz" : 28.89,
+      "osszes_szavazat_partlistas_szaz" : 28.94
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 39876,
+      "osszes_szavazat_szaz" : 4.71,
+      "osszes_szavazat_partlistas_szaz" : 4.72
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 14842,
+      "osszes_szavazat_szaz" : 1.75,
+      "osszes_szavazat_partlistas_szaz" : 1.76
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 12006,
+      "osszes_szavazat_szaz" : 1.42,
+      "osszes_szavazat_partlistas_szaz" : 1.42
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 845,
+      "osszes_szavazat" : 658,
+      "osszes_szavazat_szaz" : 0.08,
+      "osszes_szavazat_nemzlistas_szaz" : 44.19
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 1242,
+      "osszes_szavazat" : 348,
+      "osszes_szavazat_szaz" : 0.04,
+      "osszes_szavazat_nemzlistas_szaz" : 23.37
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 172,
+      "osszes_szavazat" : 104,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 6.98
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 103,
+      "osszes_szavazat" : 59,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 3.96
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 79,
+      "osszes_szavazat" : 56,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 3.76
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 61,
+      "osszes_szavazat" : 54,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 3.63
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 70,
+      "osszes_szavazat" : 50,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 3.36
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 71,
+      "osszes_szavazat" : 48,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 3.22
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 54,
+      "osszes_szavazat" : 46,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 3.09
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 82,
+      "osszes_szavazat" : 34,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 2.28
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 43,
+      "osszes_szavazat" : 29,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 1.95
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.2
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "02",
+    "feldar" : 89.08,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 241892,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 241892,
+    "szavkorben_megjelent" : 186225,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 186225,
+    "szavazott_osszesen_szaz" : 76.99,
+    "szl_urna_boritek" : 186098,
+    "szl_ervenytelen" : 1760,
+    "szl_ervenytelen_szaz" : 0.95,
+    "szl_ervenyes" : 184338,
+    "szl_ervenyes_szaz" : 99.05,
+    "partlistara_szl_ervenyes" : 178803,
+    "partlistara_szl_ervenyes_szaz" : 97.0,
+    "nemzlistara_szl_ervenyes" : 5535,
+    "nemzlistara_szl_ervenyes_szaz" : 3.0,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 100043,
+      "osszes_szavazat_szaz" : 54.27,
+      "osszes_szavazat_partlistas_szaz" : 55.95
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 65135,
+      "osszes_szavazat_szaz" : 35.33,
+      "osszes_szavazat_partlistas_szaz" : 36.43
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 9737,
+      "osszes_szavazat_szaz" : 5.28,
+      "osszes_szavazat_partlistas_szaz" : 5.45
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 4178,
+      "osszes_szavazat" : 3260,
+      "osszes_szavazat_szaz" : 1.77,
+      "osszes_szavazat_nemzlistas_szaz" : 58.9
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2575,
+      "osszes_szavazat_szaz" : 1.4,
+      "osszes_szavazat_partlistas_szaz" : 1.44
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 3922,
+      "osszes_szavazat" : 1771,
+      "osszes_szavazat_szaz" : 0.96,
+      "osszes_szavazat_nemzlistas_szaz" : 32.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1313,
+      "osszes_szavazat_szaz" : 0.71,
+      "osszes_szavazat_partlistas_szaz" : 0.73
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 592,
+      "osszes_szavazat" : 460,
+      "osszes_szavazat_szaz" : 0.25,
+      "osszes_szavazat_nemzlistas_szaz" : 8.31
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 45,
+      "osszes_szavazat" : 24,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.43
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 10,
+      "osszes_szavazat" : 7,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.13
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.09
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.05
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.04
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.02
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.02
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.02
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "03",
+    "feldar" : 88.16,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 335454,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 335454,
+    "szavkorben_megjelent" : 257666,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 257666,
+    "szavazott_osszesen_szaz" : 76.81,
+    "szl_urna_boritek" : 257638,
+    "szl_ervenytelen" : 1743,
+    "szl_ervenytelen_szaz" : 0.68,
+    "szl_ervenyes" : 255895,
+    "szl_ervenyes_szaz" : 99.32,
+    "partlistara_szl_ervenyes" : 254518,
+    "partlistara_szl_ervenyes_szaz" : 99.46,
+    "nemzlistara_szl_ervenyes" : 1377,
+    "nemzlistara_szl_ervenyes_szaz" : 0.54,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 130523,
+      "osszes_szavazat_szaz" : 51.01,
+      "osszes_szavazat_partlistas_szaz" : 51.28
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 101465,
+      "osszes_szavazat_szaz" : 39.65,
+      "osszes_szavazat_partlistas_szaz" : 39.87
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 17952,
+      "osszes_szavazat_szaz" : 7.02,
+      "osszes_szavazat_partlistas_szaz" : 7.05
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2720,
+      "osszes_szavazat_szaz" : 1.06,
+      "osszes_szavazat_partlistas_szaz" : 1.07
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1858,
+      "osszes_szavazat_szaz" : 0.73,
+      "osszes_szavazat_partlistas_szaz" : 0.73
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 978,
+      "osszes_szavazat" : 757,
+      "osszes_szavazat_szaz" : 0.3,
+      "osszes_szavazat_nemzlistas_szaz" : 54.97
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 1215,
+      "osszes_szavazat" : 472,
+      "osszes_szavazat_szaz" : 0.18,
+      "osszes_szavazat_nemzlistas_szaz" : 34.28
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 131,
+      "osszes_szavazat" : 101,
+      "osszes_szavazat_szaz" : 0.04,
+      "osszes_szavazat_nemzlistas_szaz" : 7.33
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 47,
+      "osszes_szavazat" : 30,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 2.18
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 16,
+      "osszes_szavazat" : 6,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.44
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 9,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.36
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.15
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.15
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.07
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.07
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 0,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "04",
+    "feldar" : 91.82,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 230459,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 230459,
+    "szavkorben_megjelent" : 176223,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 176223,
+    "szavazott_osszesen_szaz" : 76.47,
+    "szl_urna_boritek" : 176156,
+    "szl_ervenytelen" : 1123,
+    "szl_ervenytelen_szaz" : 0.64,
+    "szl_ervenyes" : 175033,
+    "szl_ervenyes_szaz" : 99.36,
+    "partlistara_szl_ervenyes" : 173634,
+    "partlistara_szl_ervenyes_szaz" : 99.2,
+    "nemzlistara_szl_ervenyes" : 1399,
+    "nemzlistara_szl_ervenyes_szaz" : 0.8,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 93133,
+      "osszes_szavazat_szaz" : 53.21,
+      "osszes_szavazat_partlistas_szaz" : 53.64
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 66164,
+      "osszes_szavazat_szaz" : 37.8,
+      "osszes_szavazat_partlistas_szaz" : 38.11
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 11406,
+      "osszes_szavazat_szaz" : 6.52,
+      "osszes_szavazat_partlistas_szaz" : 6.57
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1834,
+      "osszes_szavazat_szaz" : 1.05,
+      "osszes_szavazat_partlistas_szaz" : 1.06
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1097,
+      "osszes_szavazat_szaz" : 0.63,
+      "osszes_szavazat_partlistas_szaz" : 0.63
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 1324,
+      "osszes_szavazat" : 492,
+      "osszes_szavazat_szaz" : 0.28,
+      "osszes_szavazat_nemzlistas_szaz" : 35.17
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 477,
+      "osszes_szavazat" : 355,
+      "osszes_szavazat_szaz" : 0.2,
+      "osszes_szavazat_nemzlistas_szaz" : 25.38
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 413,
+      "osszes_szavazat" : 328,
+      "osszes_szavazat_szaz" : 0.19,
+      "osszes_szavazat_nemzlistas_szaz" : 23.45
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 316,
+      "osszes_szavazat" : 212,
+      "osszes_szavazat_szaz" : 0.12,
+      "osszes_szavazat_nemzlistas_szaz" : 15.15
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 11,
+      "osszes_szavazat" : 7,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.5
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.21
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.07
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.07
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 0,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "05",
+    "feldar" : 92.61,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 431912,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 431912,
+    "szavkorben_megjelent" : 317176,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 317176,
+    "szavazott_osszesen_szaz" : 73.44,
+    "szl_urna_boritek" : 317072,
+    "szl_ervenytelen" : 2843,
+    "szl_ervenytelen_szaz" : 0.9,
+    "szl_ervenyes" : 314229,
+    "szl_ervenyes_szaz" : 99.1,
+    "partlistara_szl_ervenyes" : 310461,
+    "partlistara_szl_ervenyes_szaz" : 98.8,
+    "nemzlistara_szl_ervenyes" : 3768,
+    "nemzlistara_szl_ervenyes_szaz" : 1.2,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 166125,
+      "osszes_szavazat_szaz" : 52.87,
+      "osszes_szavazat_partlistas_szaz" : 53.51
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 120689,
+      "osszes_szavazat_szaz" : 38.41,
+      "osszes_szavazat_partlistas_szaz" : 38.87
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 18772,
+      "osszes_szavazat_szaz" : 5.97,
+      "osszes_szavazat_partlistas_szaz" : 6.05
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 3184,
+      "osszes_szavazat_szaz" : 1.01,
+      "osszes_szavazat_partlistas_szaz" : 1.03
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 6962,
+      "osszes_szavazat" : 2987,
+      "osszes_szavazat_szaz" : 0.95,
+      "osszes_szavazat_nemzlistas_szaz" : 79.27
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1691,
+      "osszes_szavazat_szaz" : 0.54,
+      "osszes_szavazat_partlistas_szaz" : 0.54
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 603,
+      "osszes_szavazat" : 488,
+      "osszes_szavazat_szaz" : 0.16,
+      "osszes_szavazat_nemzlistas_szaz" : 12.95
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 156,
+      "osszes_szavazat" : 123,
+      "osszes_szavazat_szaz" : 0.04,
+      "osszes_szavazat_nemzlistas_szaz" : 3.26
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 161,
+      "osszes_szavazat" : 101,
+      "osszes_szavazat_szaz" : 0.03,
+      "osszes_szavazat_nemzlistas_szaz" : 2.68
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 37,
+      "osszes_szavazat" : 30,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.8
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 34,
+      "osszes_szavazat" : 16,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.42
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 12,
+      "osszes_szavazat" : 9,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.24
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 8,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.13
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 5,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.11
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 5,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.11
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.03
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "06",
+    "feldar" : 95.04,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 288077,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 288077,
+    "szavkorben_megjelent" : 227698,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 227698,
+    "szavazott_osszesen_szaz" : 79.04,
+    "szl_urna_boritek" : 227641,
+    "szl_ervenytelen" : 995,
+    "szl_ervenytelen_szaz" : 0.44,
+    "szl_ervenyes" : 226646,
+    "szl_ervenyes_szaz" : 99.56,
+    "partlistara_szl_ervenyes" : 226358,
+    "partlistara_szl_ervenyes_szaz" : 99.87,
+    "nemzlistara_szl_ervenyes" : 288,
+    "nemzlistara_szl_ervenyes_szaz" : 0.13,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 133271,
+      "osszes_szavazat_szaz" : 58.8,
+      "osszes_szavazat_partlistas_szaz" : 58.88
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 72729,
+      "osszes_szavazat_szaz" : 32.09,
+      "osszes_szavazat_partlistas_szaz" : 32.13
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 15609,
+      "osszes_szavazat_szaz" : 6.89,
+      "osszes_szavazat_partlistas_szaz" : 6.9
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2756,
+      "osszes_szavazat_szaz" : 1.22,
+      "osszes_szavazat_partlistas_szaz" : 1.22
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1993,
+      "osszes_szavazat_szaz" : 0.88,
+      "osszes_szavazat_partlistas_szaz" : 0.88
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 479,
+      "osszes_szavazat" : 191,
+      "osszes_szavazat_szaz" : 0.08,
+      "osszes_szavazat_nemzlistas_szaz" : 66.32
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 85,
+      "osszes_szavazat" : 54,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 18.75
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 19,
+      "osszes_szavazat" : 14,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 4.86
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 19,
+      "osszes_szavazat" : 10,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 3.47
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 6,
+      "osszes_szavazat" : 6,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 2.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 10,
+      "osszes_szavazat" : 6,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 2.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 5,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 1.04
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.69
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.69
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "07",
+    "feldar" : 85.46,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 270615,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 270615,
+    "szavkorben_megjelent" : 217540,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 217540,
+    "szavazott_osszesen_szaz" : 80.39,
+    "szl_urna_boritek" : 217455,
+    "szl_ervenytelen" : 990,
+    "szl_ervenytelen_szaz" : 0.46,
+    "szl_ervenyes" : 216465,
+    "szl_ervenyes_szaz" : 99.54,
+    "partlistara_szl_ervenyes" : 215349,
+    "partlistara_szl_ervenyes_szaz" : 99.48,
+    "nemzlistara_szl_ervenyes" : 1116,
+    "nemzlistara_szl_ervenyes_szaz" : 0.52,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 113601,
+      "osszes_szavazat_szaz" : 52.48,
+      "osszes_szavazat_partlistas_szaz" : 52.75
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 83390,
+      "osszes_szavazat_szaz" : 38.52,
+      "osszes_szavazat_partlistas_szaz" : 38.72
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 13702,
+      "osszes_szavazat_szaz" : 6.33,
+      "osszes_szavazat_partlistas_szaz" : 6.36
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2628,
+      "osszes_szavazat_szaz" : 1.21,
+      "osszes_szavazat_partlistas_szaz" : 1.22
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 2028,
+      "osszes_szavazat_szaz" : 0.94,
+      "osszes_szavazat_partlistas_szaz" : 0.94
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 942,
+      "osszes_szavazat" : 799,
+      "osszes_szavazat_szaz" : 0.37,
+      "osszes_szavazat_nemzlistas_szaz" : 71.59
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 547,
+      "osszes_szavazat" : 227,
+      "osszes_szavazat_szaz" : 0.1,
+      "osszes_szavazat_nemzlistas_szaz" : 20.34
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 38,
+      "osszes_szavazat" : 26,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 2.33
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 35,
+      "osszes_szavazat" : 24,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 2.15
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 14,
+      "osszes_szavazat" : 12,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 17,
+      "osszes_szavazat" : 10,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.9
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 12,
+      "osszes_szavazat" : 10,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.9
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 11,
+      "osszes_szavazat" : 8,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.72
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "08",
+    "feldar" : 83.51,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 281424,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 281424,
+    "szavkorben_megjelent" : 233900,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 233900,
+    "szavazott_osszesen_szaz" : 83.11,
+    "szl_urna_boritek" : 233823,
+    "szl_ervenytelen" : 1021,
+    "szl_ervenytelen_szaz" : 0.44,
+    "szl_ervenyes" : 232802,
+    "szl_ervenyes_szaz" : 99.56,
+    "partlistara_szl_ervenyes" : 231773,
+    "partlistara_szl_ervenyes_szaz" : 99.56,
+    "nemzlistara_szl_ervenyes" : 1029,
+    "nemzlistara_szl_ervenyes_szaz" : 0.44,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 119909,
+      "osszes_szavazat_szaz" : 51.51,
+      "osszes_szavazat_partlistas_szaz" : 51.74
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 93432,
+      "osszes_szavazat_szaz" : 40.13,
+      "osszes_szavazat_partlistas_szaz" : 40.31
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 14396,
+      "osszes_szavazat_szaz" : 6.18,
+      "osszes_szavazat_partlistas_szaz" : 6.21
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2280,
+      "osszes_szavazat_szaz" : 0.98,
+      "osszes_szavazat_partlistas_szaz" : 0.98
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1756,
+      "osszes_szavazat_szaz" : 0.75,
+      "osszes_szavazat_partlistas_szaz" : 0.76
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 953,
+      "osszes_szavazat" : 768,
+      "osszes_szavazat_szaz" : 0.33,
+      "osszes_szavazat_nemzlistas_szaz" : 74.64
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 454,
+      "osszes_szavazat" : 133,
+      "osszes_szavazat_szaz" : 0.06,
+      "osszes_szavazat_nemzlistas_szaz" : 12.93
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 133,
+      "osszes_szavazat" : 105,
+      "osszes_szavazat_szaz" : 0.05,
+      "osszes_szavazat_nemzlistas_szaz" : 10.2
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.49
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 10,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.39
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 5,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.39
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 10,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.29
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 17,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.29
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.19
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 9,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.1
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.1
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "09",
+    "feldar" : 87.17,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 343177,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 343177,
+    "szavkorben_megjelent" : 261817,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 261817,
+    "szavazott_osszesen_szaz" : 76.29,
+    "szl_urna_boritek" : 261640,
+    "szl_ervenytelen" : 1999,
+    "szl_ervenytelen_szaz" : 0.76,
+    "szl_ervenyes" : 259641,
+    "szl_ervenyes_szaz" : 99.24,
+    "partlistara_szl_ervenyes" : 257248,
+    "partlistara_szl_ervenyes_szaz" : 99.08,
+    "nemzlistara_szl_ervenyes" : 2393,
+    "nemzlistara_szl_ervenyes_szaz" : 0.92,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 134425,
+      "osszes_szavazat_szaz" : 51.77,
+      "osszes_szavazat_partlistas_szaz" : 52.26
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 103156,
+      "osszes_szavazat_szaz" : 39.73,
+      "osszes_szavazat_partlistas_szaz" : 40.1
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 15527,
+      "osszes_szavazat_szaz" : 5.98,
+      "osszes_szavazat_partlistas_szaz" : 6.04
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2439,
+      "osszes_szavazat_szaz" : 0.94,
+      "osszes_szavazat_partlistas_szaz" : 0.95
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 5022,
+      "osszes_szavazat" : 2201,
+      "osszes_szavazat_szaz" : 0.85,
+      "osszes_szavazat_nemzlistas_szaz" : 91.98
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1701,
+      "osszes_szavazat_szaz" : 0.66,
+      "osszes_szavazat_partlistas_szaz" : 0.66
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 110,
+      "osszes_szavazat" : 90,
+      "osszes_szavazat_szaz" : 0.03,
+      "osszes_szavazat_nemzlistas_szaz" : 3.76
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 86,
+      "osszes_szavazat" : 60,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 2.51
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 25,
+      "osszes_szavazat" : 20,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.84
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 15,
+      "osszes_szavazat" : 8,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.33
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.17
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.13
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 6,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.13
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.13
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.04
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "10",
+    "feldar" : 90.88,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 202649,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 202649,
+    "szavkorben_megjelent" : 158300,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 158300,
+    "szavazott_osszesen_szaz" : 78.12,
+    "szl_urna_boritek" : 158275,
+    "szl_ervenytelen" : 1030,
+    "szl_ervenytelen_szaz" : 0.65,
+    "szl_ervenyes" : 157245,
+    "szl_ervenyes_szaz" : 99.35,
+    "partlistara_szl_ervenyes" : 156353,
+    "partlistara_szl_ervenyes_szaz" : 99.43,
+    "nemzlistara_szl_ervenyes" : 892,
+    "nemzlistara_szl_ervenyes_szaz" : 0.57,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 81582,
+      "osszes_szavazat_szaz" : 51.88,
+      "osszes_szavazat_partlistas_szaz" : 52.18
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 61186,
+      "osszes_szavazat_szaz" : 38.91,
+      "osszes_szavazat_partlistas_szaz" : 39.13
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 10989,
+      "osszes_szavazat_szaz" : 6.99,
+      "osszes_szavazat_partlistas_szaz" : 7.03
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1691,
+      "osszes_szavazat_szaz" : 1.08,
+      "osszes_szavazat_partlistas_szaz" : 1.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 905,
+      "osszes_szavazat_szaz" : 0.58,
+      "osszes_szavazat_partlistas_szaz" : 0.58
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 1767,
+      "osszes_szavazat" : 783,
+      "osszes_szavazat_szaz" : 0.5,
+      "osszes_szavazat_nemzlistas_szaz" : 87.78
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 126,
+      "osszes_szavazat" : 85,
+      "osszes_szavazat_szaz" : 0.05,
+      "osszes_szavazat_nemzlistas_szaz" : 9.53
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 15,
+      "osszes_szavazat" : 9,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.01
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 11,
+      "osszes_szavazat" : 8,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.9
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.56
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.11
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.11
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "11",
+    "feldar" : 88.35,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 241816,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 241816,
+    "szavkorben_megjelent" : 181996,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 181996,
+    "szavazott_osszesen_szaz" : 75.26,
+    "szl_urna_boritek" : 181945,
+    "szl_ervenytelen" : 1313,
+    "szl_ervenytelen_szaz" : 0.72,
+    "szl_ervenyes" : 180632,
+    "szl_ervenyes_szaz" : 99.28,
+    "partlistara_szl_ervenyes" : 179607,
+    "partlistara_szl_ervenyes_szaz" : 99.43,
+    "nemzlistara_szl_ervenyes" : 1025,
+    "nemzlistara_szl_ervenyes_szaz" : 0.57,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 92072,
+      "osszes_szavazat_szaz" : 50.97,
+      "osszes_szavazat_partlistas_szaz" : 51.26
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 72402,
+      "osszes_szavazat_szaz" : 40.08,
+      "osszes_szavazat_partlistas_szaz" : 40.31
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 12278,
+      "osszes_szavazat_szaz" : 6.8,
+      "osszes_szavazat_partlistas_szaz" : 6.84
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1780,
+      "osszes_szavazat_szaz" : 0.99,
+      "osszes_szavazat_partlistas_szaz" : 0.99
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1075,
+      "osszes_szavazat_szaz" : 0.6,
+      "osszes_szavazat_partlistas_szaz" : 0.6
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 2382,
+      "osszes_szavazat" : 997,
+      "osszes_szavazat_szaz" : 0.55,
+      "osszes_szavazat_nemzlistas_szaz" : 97.27
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 20,
+      "osszes_szavazat" : 14,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.37
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.39
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 11,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.29
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.29
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 2,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.2
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.1
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.1
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "12",
+    "feldar" : 92.86,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 212161,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 212161,
+    "szavkorben_megjelent" : 168162,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 168162,
+    "szavazott_osszesen_szaz" : 79.26,
+    "szl_urna_boritek" : 168101,
+    "szl_ervenytelen" : 892,
+    "szl_ervenytelen_szaz" : 0.53,
+    "szl_ervenyes" : 167209,
+    "szl_ervenyes_szaz" : 99.47,
+    "partlistara_szl_ervenyes" : 166001,
+    "partlistara_szl_ervenyes_szaz" : 99.28,
+    "nemzlistara_szl_ervenyes" : 1208,
+    "nemzlistara_szl_ervenyes_szaz" : 0.72,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 92550,
+      "osszes_szavazat_szaz" : 55.35,
+      "osszes_szavazat_partlistas_szaz" : 55.75
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 60047,
+      "osszes_szavazat_szaz" : 35.91,
+      "osszes_szavazat_partlistas_szaz" : 36.17
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 9968,
+      "osszes_szavazat_szaz" : 5.96,
+      "osszes_szavazat_partlistas_szaz" : 6.0
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2120,
+      "osszes_szavazat_szaz" : 1.27,
+      "osszes_szavazat_partlistas_szaz" : 1.28
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1316,
+      "osszes_szavazat_szaz" : 0.79,
+      "osszes_szavazat_partlistas_szaz" : 0.79
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 1299,
+      "osszes_szavazat" : 1111,
+      "osszes_szavazat_szaz" : 0.66,
+      "osszes_szavazat_nemzlistas_szaz" : 91.97
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 53,
+      "osszes_szavazat" : 36,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 2.98
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 86,
+      "osszes_szavazat" : 33,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 2.73
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 18,
+      "osszes_szavazat" : 15,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.24
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 12,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.41
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 8,
+      "osszes_szavazat" : 5,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.41
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "13",
+    "feldar" : 89.71,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 124106,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 124106,
+    "szavkorben_megjelent" : 94465,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 94465,
+    "szavazott_osszesen_szaz" : 76.12,
+    "szl_urna_boritek" : 94398,
+    "szl_ervenytelen" : 799,
+    "szl_ervenytelen_szaz" : 0.85,
+    "szl_ervenyes" : 93599,
+    "szl_ervenyes_szaz" : 99.15,
+    "partlistara_szl_ervenyes" : 92140,
+    "partlistara_szl_ervenyes_szaz" : 98.44,
+    "nemzlistara_szl_ervenyes" : 1459,
+    "nemzlistara_szl_ervenyes_szaz" : 1.56,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 43657,
+      "osszes_szavazat_szaz" : 46.64,
+      "osszes_szavazat_partlistas_szaz" : 47.38
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 40166,
+      "osszes_szavazat_szaz" : 42.91,
+      "osszes_szavazat_partlistas_szaz" : 43.59
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 6841,
+      "osszes_szavazat_szaz" : 7.31,
+      "osszes_szavazat_partlistas_szaz" : 7.42
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 2197,
+      "osszes_szavazat" : 1054,
+      "osszes_szavazat_szaz" : 1.13,
+      "osszes_szavazat_nemzlistas_szaz" : 72.24
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1014,
+      "osszes_szavazat_szaz" : 1.08,
+      "osszes_szavazat_partlistas_szaz" : 1.1
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 462,
+      "osszes_szavazat_szaz" : 0.49,
+      "osszes_szavazat_partlistas_szaz" : 0.5
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 402,
+      "osszes_szavazat" : 348,
+      "osszes_szavazat_szaz" : 0.37,
+      "osszes_szavazat_nemzlistas_szaz" : 23.85
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 63,
+      "osszes_szavazat" : 54,
+      "osszes_szavazat_szaz" : 0.06,
+      "osszes_szavazat_nemzlistas_szaz" : 3.7
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.21
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "14",
+    "feldar" : 86.14,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 867415,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 867415,
+    "szavkorben_megjelent" : 712274,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 712274,
+    "szavazott_osszesen_szaz" : 82.11,
+    "szl_urna_boritek" : 711917,
+    "szl_ervenytelen" : 3311,
+    "szl_ervenytelen_szaz" : 0.47,
+    "szl_ervenyes" : 708606,
+    "szl_ervenyes_szaz" : 99.53,
+    "partlistara_szl_ervenyes" : 704131,
+    "partlistara_szl_ervenyes_szaz" : 99.37,
+    "nemzlistara_szl_ervenyes" : 4475,
+    "nemzlistara_szl_ervenyes_szaz" : 0.63,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 397193,
+      "osszes_szavazat_szaz" : 56.05,
+      "osszes_szavazat_partlistas_szaz" : 56.41
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 248179,
+      "osszes_szavazat_szaz" : 35.02,
+      "osszes_szavazat_partlistas_szaz" : 35.25
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 44918,
+      "osszes_szavazat_szaz" : 6.34,
+      "osszes_szavazat_partlistas_szaz" : 6.38
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 7382,
+      "osszes_szavazat_szaz" : 1.04,
+      "osszes_szavazat_partlistas_szaz" : 1.05
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 6459,
+      "osszes_szavazat_szaz" : 0.91,
+      "osszes_szavazat_partlistas_szaz" : 0.92
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 4376,
+      "osszes_szavazat" : 3577,
+      "osszes_szavazat_szaz" : 0.5,
+      "osszes_szavazat_nemzlistas_szaz" : 79.93
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 1642,
+      "osszes_szavazat" : 623,
+      "osszes_szavazat_szaz" : 0.09,
+      "osszes_szavazat_nemzlistas_szaz" : 13.92
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 142,
+      "osszes_szavazat" : 115,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 2.57
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 65,
+      "osszes_szavazat" : 47,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.05
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 54,
+      "osszes_szavazat" : 33,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.74
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 31,
+      "osszes_szavazat" : 27,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.6
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 29,
+      "osszes_szavazat" : 19,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.42
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 13,
+      "osszes_szavazat" : 11,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.25
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 25,
+      "osszes_szavazat" : 10,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.22
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 17,
+      "osszes_szavazat" : 8,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.18
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 11,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.09
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.02
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "15",
+    "feldar" : 92.31,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 212381,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 212381,
+    "szavkorben_megjelent" : 163191,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 163191,
+    "szavazott_osszesen_szaz" : 76.84,
+    "szl_urna_boritek" : 163114,
+    "szl_ervenytelen" : 1011,
+    "szl_ervenytelen_szaz" : 0.62,
+    "szl_ervenyes" : 162103,
+    "szl_ervenyes_szaz" : 99.38,
+    "partlistara_szl_ervenyes" : 161064,
+    "partlistara_szl_ervenyes_szaz" : 99.36,
+    "nemzlistara_szl_ervenyes" : 1039,
+    "nemzlistara_szl_ervenyes_szaz" : 0.64,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 81179,
+      "osszes_szavazat_szaz" : 50.08,
+      "osszes_szavazat_partlistas_szaz" : 50.4
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 67525,
+      "osszes_szavazat_szaz" : 41.66,
+      "osszes_szavazat_partlistas_szaz" : 41.92
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 9329,
+      "osszes_szavazat_szaz" : 5.75,
+      "osszes_szavazat_partlistas_szaz" : 5.79
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2067,
+      "osszes_szavazat_szaz" : 1.28,
+      "osszes_szavazat_partlistas_szaz" : 1.28
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 964,
+      "osszes_szavazat_szaz" : 0.59,
+      "osszes_szavazat_partlistas_szaz" : 0.6
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 1340,
+      "osszes_szavazat" : 678,
+      "osszes_szavazat_szaz" : 0.42,
+      "osszes_szavazat_nemzlistas_szaz" : 65.26
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 256,
+      "osszes_szavazat" : 186,
+      "osszes_szavazat_szaz" : 0.11,
+      "osszes_szavazat_nemzlistas_szaz" : 17.9
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 225,
+      "osszes_szavazat" : 168,
+      "osszes_szavazat_szaz" : 0.1,
+      "osszes_szavazat_nemzlistas_szaz" : 16.17
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 5,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.38
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.29
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "16",
+    "feldar" : 85.46,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 349585,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 349585,
+    "szavkorben_megjelent" : 260019,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 260019,
+    "szavazott_osszesen_szaz" : 74.38,
+    "szl_urna_boritek" : 259938,
+    "szl_ervenytelen" : 2280,
+    "szl_ervenytelen_szaz" : 0.88,
+    "szl_ervenyes" : 257658,
+    "szl_ervenyes_szaz" : 99.12,
+    "partlistara_szl_ervenyes" : 255626,
+    "partlistara_szl_ervenyes_szaz" : 99.21,
+    "nemzlistara_szl_ervenyes" : 2032,
+    "nemzlistara_szl_ervenyes_szaz" : 0.79,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 125926,
+      "osszes_szavazat_szaz" : 48.87,
+      "osszes_szavazat_partlistas_szaz" : 49.26
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 113780,
+      "osszes_szavazat_szaz" : 44.16,
+      "osszes_szavazat_partlistas_szaz" : 44.51
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 12603,
+      "osszes_szavazat_szaz" : 4.89,
+      "osszes_szavazat_partlistas_szaz" : 4.93
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2176,
+      "osszes_szavazat_szaz" : 0.84,
+      "osszes_szavazat_partlistas_szaz" : 0.85
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 4049,
+      "osszes_szavazat" : 1682,
+      "osszes_szavazat_szaz" : 0.65,
+      "osszes_szavazat_nemzlistas_szaz" : 82.78
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1141,
+      "osszes_szavazat_szaz" : 0.44,
+      "osszes_szavazat_partlistas_szaz" : 0.45
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 177,
+      "osszes_szavazat" : 136,
+      "osszes_szavazat_szaz" : 0.05,
+      "osszes_szavazat_nemzlistas_szaz" : 6.69
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 214,
+      "osszes_szavazat" : 107,
+      "osszes_szavazat_szaz" : 0.04,
+      "osszes_szavazat_nemzlistas_szaz" : 5.27
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 109,
+      "osszes_szavazat" : 68,
+      "osszes_szavazat_szaz" : 0.03,
+      "osszes_szavazat_nemzlistas_szaz" : 3.35
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 55,
+      "osszes_szavazat" : 26,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 1.28
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 16,
+      "osszes_szavazat" : 12,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.59
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.05
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "17",
+    "feldar" : 88.45,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 143487,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 143487,
+    "szavkorben_megjelent" : 110760,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 110760,
+    "szavazott_osszesen_szaz" : 77.19,
+    "szl_urna_boritek" : 110702,
+    "szl_ervenytelen" : 697,
+    "szl_ervenytelen_szaz" : 0.63,
+    "szl_ervenyes" : 110005,
+    "szl_ervenyes_szaz" : 99.37,
+    "partlistara_szl_ervenyes" : 108270,
+    "partlistara_szl_ervenyes_szaz" : 98.42,
+    "nemzlistara_szl_ervenyes" : 1735,
+    "nemzlistara_szl_ervenyes_szaz" : 1.58,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 51454,
+      "osszes_szavazat_szaz" : 46.77,
+      "osszes_szavazat_partlistas_szaz" : 47.52
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 48042,
+      "osszes_szavazat_szaz" : 43.67,
+      "osszes_szavazat_partlistas_szaz" : 44.37
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 7095,
+      "osszes_szavazat_szaz" : 6.45,
+      "osszes_szavazat_partlistas_szaz" : 6.55
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 1667,
+      "osszes_szavazat" : 1327,
+      "osszes_szavazat_szaz" : 1.21,
+      "osszes_szavazat_nemzlistas_szaz" : 76.48
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1076,
+      "osszes_szavazat_szaz" : 0.98,
+      "osszes_szavazat_partlistas_szaz" : 0.99
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 603,
+      "osszes_szavazat_szaz" : 0.55,
+      "osszes_szavazat_partlistas_szaz" : 0.56
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 803,
+      "osszes_szavazat" : 396,
+      "osszes_szavazat_szaz" : 0.36,
+      "osszes_szavazat_nemzlistas_szaz" : 22.82
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 7,
+      "osszes_szavazat" : 6,
+      "osszes_szavazat_szaz" : 0.01,
+      "osszes_szavazat_nemzlistas_szaz" : 0.35
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 6,
+      "osszes_szavazat" : 3,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.17
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.06
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.06
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.06
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "18",
+    "feldar" : 86.99,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 158475,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 158475,
+    "szavkorben_megjelent" : 131544,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 131544,
+    "szavazott_osszesen_szaz" : 83.01,
+    "szl_urna_boritek" : 131514,
+    "szl_ervenytelen" : 651,
+    "szl_ervenytelen_szaz" : 0.5,
+    "szl_ervenyes" : 130863,
+    "szl_ervenyes_szaz" : 99.5,
+    "partlistara_szl_ervenyes" : 130380,
+    "partlistara_szl_ervenyes_szaz" : 99.63,
+    "nemzlistara_szl_ervenyes" : 483,
+    "nemzlistara_szl_ervenyes_szaz" : 0.37,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 60639,
+      "osszes_szavazat_szaz" : 46.34,
+      "osszes_szavazat_partlistas_szaz" : 46.51
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 59531,
+      "osszes_szavazat_szaz" : 45.49,
+      "osszes_szavazat_partlistas_szaz" : 45.66
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 7975,
+      "osszes_szavazat_szaz" : 6.09,
+      "osszes_szavazat_partlistas_szaz" : 6.12
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1365,
+      "osszes_szavazat_szaz" : 1.04,
+      "osszes_szavazat_partlistas_szaz" : 1.05
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 870,
+      "osszes_szavazat_szaz" : 0.66,
+      "osszes_szavazat_partlistas_szaz" : 0.67
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "vpOsszesNemz" : 216,
+      "osszes_szavazat" : 166,
+      "osszes_szavazat_szaz" : 0.13,
+      "osszes_szavazat_nemzlistas_szaz" : 34.37
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 185,
+      "osszes_szavazat" : 142,
+      "osszes_szavazat_szaz" : 0.11,
+      "osszes_szavazat_nemzlistas_szaz" : 29.4
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 117,
+      "osszes_szavazat" : 101,
+      "osszes_szavazat_szaz" : 0.08,
+      "osszes_szavazat_nemzlistas_szaz" : 20.91
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 190,
+      "osszes_szavazat" : 68,
+      "osszes_szavazat_szaz" : 0.05,
+      "osszes_szavazat_nemzlistas_szaz" : 14.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 4,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.83
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 3,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.21
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.21
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "19",
+    "feldar" : 88.74,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 227452,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 227452,
+    "szavkorben_megjelent" : 183853,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 183853,
+    "szavazott_osszesen_szaz" : 80.83,
+    "szl_urna_boritek" : 183794,
+    "szl_ervenytelen" : 933,
+    "szl_ervenytelen_szaz" : 0.51,
+    "szl_ervenyes" : 182861,
+    "szl_ervenyes_szaz" : 99.49,
+    "partlistara_szl_ervenyes" : 181654,
+    "partlistara_szl_ervenyes_szaz" : 99.34,
+    "nemzlistara_szl_ervenyes" : 1207,
+    "nemzlistara_szl_ervenyes_szaz" : 0.66,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 97262,
+      "osszes_szavazat_szaz" : 53.19,
+      "osszes_szavazat_partlistas_szaz" : 53.54
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 69160,
+      "osszes_szavazat_szaz" : 37.82,
+      "osszes_szavazat_partlistas_szaz" : 38.07
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 11370,
+      "osszes_szavazat_szaz" : 6.22,
+      "osszes_szavazat_partlistas_szaz" : 6.26
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 2374,
+      "osszes_szavazat_szaz" : 1.3,
+      "osszes_szavazat_partlistas_szaz" : 1.31
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1488,
+      "osszes_szavazat_szaz" : 0.81,
+      "osszes_szavazat_partlistas_szaz" : 0.82
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 1185,
+      "osszes_szavazat" : 983,
+      "osszes_szavazat_szaz" : 0.54,
+      "osszes_szavazat_nemzlistas_szaz" : 81.44
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 437,
+      "osszes_szavazat" : 182,
+      "osszes_szavazat_szaz" : 0.1,
+      "osszes_szavazat_nemzlistas_szaz" : 15.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 45,
+      "osszes_szavazat" : 28,
+      "osszes_szavazat_szaz" : 0.02,
+      "osszes_szavazat_nemzlistas_szaz" : 2.32
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 17,
+      "osszes_szavazat" : 9,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.75
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 8,
+      "osszes_szavazat" : 4,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.33
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.08
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  }, {
+    "oszint" : "4",
+    "maz" : "20",
+    "feldar" : 92.49,
+    "jogeros" : "N",
+    "eredm" : "0",
+    "vp_belf_njben" : 185515,
+    "vp_atjel" : 0,
+    "vp_kulkepv" : 0,
+    "vp_osszes" : 185515,
+    "szavkorben_megjelent" : 149153,
+    "beerkezett_boritekok" : 0,
+    "szavazott_osszesen" : 149153,
+    "szavazott_osszesen_szaz" : 80.4,
+    "szl_urna_boritek" : 149091,
+    "szl_ervenytelen" : 788,
+    "szl_ervenytelen_szaz" : 0.53,
+    "szl_ervenyes" : 148303,
+    "szl_ervenyes_szaz" : 99.47,
+    "partlistara_szl_ervenyes" : 147868,
+    "partlistara_szl_ervenyes_szaz" : 99.71,
+    "nemzlistara_szl_ervenyes" : 435,
+    "nemzlistara_szl_ervenyes_szaz" : 0.29,
+    "tetelek" : [ {
+      "sorsz" : 2,
+      "tl_id" : 1934,
+      "osszes_szavazat" : 74487,
+      "osszes_szavazat_szaz" : 50.23,
+      "osszes_szavazat_partlistas_szaz" : 50.37
+    }, {
+      "sorsz" : 5,
+      "tl_id" : 1930,
+      "osszes_szavazat" : 61318,
+      "osszes_szavazat_szaz" : 41.35,
+      "osszes_szavazat_partlistas_szaz" : 41.47
+    }, {
+      "sorsz" : 3,
+      "tl_id" : 1923,
+      "osszes_szavazat" : 9257,
+      "osszes_szavazat_szaz" : 6.24,
+      "osszes_szavazat_partlistas_szaz" : 6.26
+    }, {
+      "sorsz" : 4,
+      "tl_id" : 1932,
+      "osszes_szavazat" : 1770,
+      "osszes_szavazat_szaz" : 1.19,
+      "osszes_szavazat_partlistas_szaz" : 1.2
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1935,
+      "osszes_szavazat" : 1036,
+      "osszes_szavazat_szaz" : 0.7,
+      "osszes_szavazat_partlistas_szaz" : 0.7
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1921,
+      "vpOsszesNemz" : 555,
+      "osszes_szavazat" : 316,
+      "osszes_szavazat_szaz" : 0.21,
+      "osszes_szavazat_nemzlistas_szaz" : 72.64
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1931,
+      "vpOsszesNemz" : 82,
+      "osszes_szavazat" : 66,
+      "osszes_szavazat_szaz" : 0.04,
+      "osszes_szavazat_nemzlistas_szaz" : 15.17
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1926,
+      "vpOsszesNemz" : 64,
+      "osszes_szavazat" : 50,
+      "osszes_szavazat_szaz" : 0.03,
+      "osszes_szavazat_nemzlistas_szaz" : 11.49
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1919,
+      "vpOsszesNemz" : 5,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.23
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1920,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.23
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1933,
+      "vpOsszesNemz" : 1,
+      "osszes_szavazat" : 1,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.23
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1927,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1925,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1924,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1922,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1929,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    }, {
+      "sorsz" : 1,
+      "tl_id" : 1928,
+      "vpOsszesNemz" : 2,
+      "osszes_szavazat" : 0,
+      "osszes_szavazat_szaz" : 0.0,
+      "osszes_szavazat_nemzlistas_szaz" : 0.0
+    } ]
+  } ]
+}

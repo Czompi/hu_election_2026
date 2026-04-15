@@ -1,0 +1,41 @@
+{
+  "PvOnHeader" : {
+    "generated" : "2026-04-14T23:29:05+02:00",
+    "val_dat" : "2026-04-12T00:00:00+02:00",
+    "vl_id" : 467,
+    "nvv_id" : 542
+  },
+  "list" : [ {
+    "tabla" : "JELIDO",
+    "kod" : "1",
+    "megnev" : "07:00"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "2",
+    "megnev" : "09:00"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "3",
+    "megnev" : "11:00"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "4",
+    "megnev" : "13:00"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "5",
+    "megnev" : "15:00"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "6",
+    "megnev" : "17:00"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "7",
+    "megnev" : "18:30"
+  }, {
+    "tabla" : "JELIDO",
+    "kod" : "8",
+    "megnev" : "19:00"
+  } ]
+}
